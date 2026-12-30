@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chronicle — History &amp; Inventions Timeline Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">⏳</div>
+        <div class="brand-text">
+          <h1>Chronicle</h1>
+          <span class="brand-sub" id="dataset-badge">1,000 Events &amp; Inventions · 2000 BC – 2026</span>
+        </div>
+      </div>
+
+      <div class="topbar-stats" aria-label="Game statistics">
+        <div class="stat-pill">
+          <span class="stat-label">Score</span>
+          <span class="stat-value" id="score-value">0</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">In Pack</span>
+          <span class="stat-value" id="pack-count">1</span>
+        </div>
+        <div class="stat-pill stat-pill--gold">
+          <span class="stat-label">Best</span>
+          <span class="stat-value" id="best-value">0</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <label class="mode-select-wrap" title="Filter card deck">
+          <span class="sr-only">Deck Mode</span>
+          <select id="mode-select" class="mode-select">
+            <option value="all">All Cards (1,000)</option>
+            <option value="invention">Inventions Only</option>
+            <option value="event">Historic Events Only</option>
+          </select>
+        </label>
+        <button type="button" id="btn-archive" class="btn btn--ghost" title="Browse all 1,000 events">
+          Archive
+        </button>
+        <button type="button" id="btn-sound" class="btn btn--icon" aria-label="Toggle sound" title="Toggle sound">
+          🔊
+        </button>
+        <button type="button" id="btn-restart" class="btn btn--primary">
+          New Game
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Game Stage -->
+    <main class="stage">
+      <!-- Feedback Toast / Banner -->
+      <div id="feedback-banner" class="feedback-banner" role="status" aria-live="polite">
+        <span id="feedback-text">Place the mystery card before, after, or in between your timeline cards.</span>
+      </div>
+
+      <!-- Active Mystery Card Area -->
+      <section class="mystery-section" aria-label="Current card to place">
+        <div class="mystery-prompt">
+          <span class="prompt-kicker">NEXT CARD TO PLACE</span>
+          <p class="prompt-hint">Click any <strong>+ Place Here</strong> slot below, drag the card onto the timeline, or use <kbd>←</kbd> <kbd>→</kbd> &amp; <kbd>Enter</kbd>.</p>
+        </div>
+
+        <div class="mystery-card-wrap">
+          <article id="mystery-card" class="card card--mystery" draggable="true" aria-label="Mystery event card">
+            <div class="card-top">
+              <span id="mystery-type" class="badge badge--type">Invention</span>
+              <span id="mystery-category" class="badge badge--category">Science &amp; Math</span>
+            </div>
+            <div class="card-year-seal card-year-seal--hidden" id="mystery-year">
+              <span>? ? ? ?</span>
+            </div>
+            <h2 id="mystery-title" class="card-title">Loading deck…</h2>
+            <p id="mystery-summary" class="card-summary">Preparing 1,000 historical events and inventions from 2000 BC to 2026.</p>
+            <div class="card-drag-hint">⋮⋮ Drag or click a slot below</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Timeline Pack Area -->
+      <section class="timeline-section" aria-label="Your timeline pack">
+        <div class="timeline-header">
+          <div class="timeline-meta">
+            <h3>Your Pack <span class="timeline-span" id="timeline-span"></span></h3>
+            <span class="timeline-order-hint">Earliest (Left) → Latest (Right)</span>
+          </div>
+          <div class="timeline-nav">
+            <button type="button" id="scroll-left" class="btn btn--icon btn--small" aria-label="Scroll timeline left">←</button>
+            <button type="button" id="scroll-right" class="btn btn--icon btn--small" aria-label="Scroll timeline right">→</button>
+          </div>
+        </div>
+
+        <div class="timeline-viewport" id="timeline-viewport">
+          <div class="timeline-rail" aria-hidden="true"></div>
+          <div class="timeline-track" id="timeline-track" role="list">
+            <!-- Dynamically populated with drop slots and placed cards -->
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Game Over Modal -->
+  <div id="gameover-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="gameover-title">
+    <div class="modal modal--gameover">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">TIMELINE BROKEN</span>
+          <h2 id="gameover-title">Game Over</h2>
+        </div>
+        <div id="new-best-badge" class="new-best-badge" hidden>★ New Best!</div>
+      </div>
+
+      <div class="gameover-scores">
+        <div class="score-box">
+          <span class="score-box-label">Final Score</span>
+          <span class="score-box-val" id="go-score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="score-box-label">Cards in Pack</span>
+          <span class="score-box-val" id="go-pack">1</span>
+        </div>
+        <div class="score-box score-box--gold">
+          <span class="score-box-label">Best Score</span>
+          <span class="score-box-val" id="go-best">0</span>
+        </div>
+      </div>
+
+      <div class="missed-card-panel">
+        <div class="missed-label">THE CARD THAT TRIPPED YOU UP</div>
+        <div class="missed-card-row">
+          <div class="missed-year" id="go-missed-year">1440</div>
+          <div class="missed-info">
+            <h3 id="go-missed-title">Event Title</h3>
+            <p id="go-missed-summary">Event description goes here.</p>
+            <p class="missed-detail" id="go-missed-detail"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="recap-section">
+        <h4>Your Collected Pack (<span id="go-recap-count">0</span> cards)</h4>
+        <div class="recap-list" id="go-recap-list"></div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="go-browse" class="btn btn--ghost">Browse 1,000 Events</button>
+        <button type="button" id="go-play-again" class="btn btn--primary btn--large">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1,000-Card Archive Modal -->
+  <div id="archive-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="archive-title">
+    <div class="modal modal--archive">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">COMPLETE DATASET</span>
+          <h2 id="archive-title">1,000 Historic Events &amp; Inventions</h2>
+        </div>
+        <button type="button" id="archive-close" class="btn btn--icon" aria-label="Close archive">✕</button>
+      </div>
+
+      <div class="archive-controls">
+        <input type="search" id="archive-search" class="archive-input" placeholder="Search events, inventions, or years (e.g. printing, 1969, penicillin)…" />
+        <select id="archive-type" class="archive-select">
+          <option value="all">All Types</option>
+          <option value="invention">Inventions</option>
+          <option value="event">Historic Events</option>
+        </select>
+        <select id="archive-era" class="archive-select">
+          <option value="all">All Eras (2000 BC – 2026)</option>
+          <option value="ancient">Ancient (2000 BC – 499 AD)</option>
+          <option value="medieval">Medieval &amp; Renaissance (500 – 1699)</option>
+          <option value="industrial">Enlightenment &amp; Industrial (1700 – 1899)</option>
+          <option value="20th">20th Century (1900 – 1979)</option>
+          <option value="modern">Modern Era (1980 – 2026)</option>
+        </select>
+        <span class="archive-count" id="archive-count">1,000 shown</span>
+      </div>
+
+      <div class="archive-table-wrap">
+        <table class="archive-table">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Event / Invention</th>
+              <th>Type</th>
+              <th>Category</th>
+            </tr>
+          </thead>
+          <tbody id="archive-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/events.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

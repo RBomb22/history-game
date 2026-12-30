@@ -1,0 +1,1507 @@
+[
+  {
+    "title": "Smallpox Declared Eradicated",
+    "year": 1980,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "The World Health Organization officially certifies the complete global eradication of smallpox following an unprecedented vaccination campaign."
+  },
+  {
+    "title": "Solidarity Trade Union Founded",
+    "year": 1980,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Polish shipyard workers led by Lech Walesa form Solidarity, the Soviet bloc's first independent trade union."
+  },
+  {
+    "title": "Iran-Iraq War Begins",
+    "year": 1980,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Iraqi forces invade Iran, igniting a brutal war of attrition that devastates both nations and reshapes Gulf politics."
+  },
+  {
+    "title": "Pac-Man Arcade Game Released",
+    "year": 1980,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Namco releases the maze-chase game Pac-Man, creating an iconic arcade character and a worldwide gaming sensation."
+  },
+  {
+    "title": "Post-it Notes Commercial Launch",
+    "year": 1980,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Inventors Spencer Silver and Art Fry bring repositionable adhesive paper notes to offices and classrooms everywhere."
+  },
+  {
+    "title": "First Space Shuttle Launch",
+    "year": 1981,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA's Space Shuttle Columbia lifts off from Florida as the world's first reusable orbital spacecraft."
+  },
+  {
+    "title": "IBM Personal Computer Released",
+    "year": 1981,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "IBM introduces its personal computer, establishing an open hardware standard that transforms home and office computing."
+  },
+  {
+    "title": "Scanning Tunneling Microscope Invented",
+    "year": 1981,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Gerd Binnig and Heinrich Rohrer invent the scanning tunneling microscope, enabling scientists to image individual atoms."
+  },
+  {
+    "title": "First AIDS Cases Identified",
+    "year": 1981,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "Medical researchers first document clusters of an unexplained immune deficiency syndrome that becomes known as AIDS."
+  },
+  {
+    "title": "Falklands War",
+    "year": 1982,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "British and Argentine forces clash over the Falkland Islands in a brief, intense South Atlantic conflict."
+  },
+  {
+    "title": "Compact Disc Commercial Release",
+    "year": 1982,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Sony and Philips launch the compact disc, bringing laser-read digital audio into mainstream music listening."
+  },
+  {
+    "title": "Jarvik-7 Artificial Heart Implanted",
+    "year": 1982,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Surgeons implant a permanent mechanical heart into a human patient, marking a milestone in artificial organ engineering."
+  },
+  {
+    "title": "Vietnam Veterans Memorial Dedicated",
+    "year": 1982,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Maya Lin's minimalist black granite wall is dedicated in Washington, redefining the language of modern memorials."
+  },
+  {
+    "title": "Commodore 64 Home Computer Released",
+    "year": 1982,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Commodore releases an affordable eight-bit home computer that becomes the best-selling personal computer model ever."
+  },
+  {
+    "title": "TCP/IP Standardizes the Internet",
+    "year": 1983,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "ARPANET adopts the TCP/IP networking protocol, creating the technical foundation of the modern global internet."
+  },
+  {
+    "title": "Polymerase Chain Reaction Invented",
+    "year": 1983,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Kary Mullis devises polymerase chain reaction, allowing scientists to amplify tiny DNA samples into millions of copies."
+  },
+  {
+    "title": "Motorola DynaTAC Mobile Phone Approved",
+    "year": 1983,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Regulators approve Motorola's handheld DynaTAC cellular phone, ushering in the era of wireless personal communication."
+  },
+  {
+    "title": "Sally Ride Flies Into Orbit",
+    "year": 1983,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Astronaut Sally Ride flies aboard Space Shuttle Challenger, becoming the first American woman to reach space."
+  },
+  {
+    "title": "Apple Macintosh Launched",
+    "year": 1984,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Apple introduces the Macintosh computer with a graphical interface and mouse, bringing intuitive computing to consumers."
+  },
+  {
+    "title": "Genetic Fingerprinting Discovered",
+    "year": 1984,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Geneticist Alec Jeffreys discovers DNA fingerprinting, revolutionizing forensic crime investigation and paternity testing worldwide."
+  },
+  {
+    "title": "Sino-British Joint Declaration Signed",
+    "year": 1984,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Britain and China agree on terms to transfer sovereignty over Hong Kong while preserving its autonomous system."
+  },
+  {
+    "title": "Assassination of Indira Gandhi",
+    "year": 1984,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Indian Prime Minister Indira Gandhi is assassinated by her bodyguards, sparking political upheaval and sectarian violence."
+  },
+  {
+    "title": "Antarctic Ozone Hole Discovered",
+    "year": 1985,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "British Antarctic Survey scientists report severe seasonal ozone depletion over Antarctica, sparking urgent global environmental action."
+  },
+  {
+    "title": "Wreck of the Titanic Found",
+    "year": 1985,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Oceanographers Robert Ballard and Jean-Louis Michel locate the sunken wreck of RMS Titanic on the Atlantic seabed."
+  },
+  {
+    "title": "Windows Graphical Environment Released",
+    "year": 1985,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Microsoft ships its first graphical Windows software for personal computers, laying the groundwork for dominant desktop interfaces."
+  },
+  {
+    "title": "Buckminsterfullerene Carbon Molecules Discovered",
+    "year": 1985,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Chemists discover hollow carbon-sixty molecules shaped like soccer balls, opening the field of carbon nanotechnology."
+  },
+  {
+    "title": "Chernobyl Nuclear Disaster",
+    "year": 1986,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "A catastrophic reactor explosion at Chernobyl spreads radioactive fallout across Europe and transforms global nuclear safety."
+  },
+  {
+    "title": "Space Shuttle Challenger Disaster",
+    "year": 1986,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Space Shuttle Challenger breaks apart shortly after liftoff, claiming seven astronauts and halting American shuttle flights."
+  },
+  {
+    "title": "High-Temperature Superconductors Discovered",
+    "year": 1986,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Georg Bednorz and Alex Muller discover ceramic superconductors that function at dramatically warmer liquid-nitrogen temperatures."
+  },
+  {
+    "title": "Stereolithography 3D Printing Patented",
+    "year": 1986,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chuck Hull patents stereolithography, establishing additive manufacturing by curing liquid resin layer by layer with lasers."
+  },
+  {
+    "title": "Montreal Protocol Signed",
+    "year": 1987,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Nations sign a landmark treaty to phase out ozone-depleting chemicals, creating history's most successful environmental pact."
+  },
+  {
+    "title": "Black Monday Stock Market Crash",
+    "year": 1987,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Global stock exchanges suffer their steepest single-day percentage plunge, triggering computerized trading circuit breakers worldwide."
+  },
+  {
+    "title": "GIF Image Format Created",
+    "year": 1987,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Computer scientists at CompuServe create the compressed GIF format, enabling portable graphics and looping animations online."
+  },
+  {
+    "title": "Lovastatin Cholesterol Drug Approved",
+    "year": 1987,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Medical regulators approve lovastatin as the first commercial statin, dramatically reducing heart attacks and strokes worldwide."
+  },
+  {
+    "title": "Soviet Withdrawal from Afghanistan Begins",
+    "year": 1988,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Soviet troops begin retreating from Afghanistan after a bruising conflict, accelerating the Soviet Union's geopolitical decline."
+  },
+  {
+    "title": "Pan Am Flight 103 Bombing",
+    "year": 1988,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "A terrorist bomb destroys a transatlantic airliner over Lockerbie, Scotland, prompting sweeping international aviation security reforms."
+  },
+  {
+    "title": "First Transatlantic Fiber-Optic Cable",
+    "year": 1988,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Engineers lay a submarine fiber-optic cable between North America and Europe, vastly expanding global telecommunications capacity."
+  },
+  {
+    "title": "Internet Relay Chat Created",
+    "year": 1988,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Jarkko Oikarinen creates Internet Relay Chat, introducing real-time group text messaging across networked computers worldwide."
+  },
+  {
+    "title": "Fall of the Berlin Wall",
+    "year": 1989,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Crowds dismantle the Berlin Wall after peaceful East German protests, symbolizing the Cold War's dramatic collapse."
+  },
+  {
+    "title": "Tiananmen Square Protests",
+    "year": 1989,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Student-led pro-democracy demonstrations in Beijing end in a violent military crackdown that reverberates around the world."
+  },
+  {
+    "title": "World Wide Web Proposed",
+    "year": 1989,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Tim Berners-Lee drafts a hypertext information proposal at CERN, conceiving the architecture of the World Wide Web."
+  },
+  {
+    "title": "Louvre Glass Pyramid Opens",
+    "year": 1989,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Architect I. M. Pei's bold glass-and-metal pyramid opens in Paris as the Louvre Museum's iconic entrance."
+  },
+  {
+    "title": "Nintendo Game Boy Released",
+    "year": 1989,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Nintendo launches its durable pocket-sized Game Boy, making portable electronic gaming a worldwide cultural phenomenon."
+  },
+  {
+    "title": "Hubble Space Telescope Launched",
+    "year": 1990,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA deploys the Hubble Space Telescope into orbit, transforming astronomy with crystal-clear views of deep space."
+  },
+  {
+    "title": "German Reunification Achieved",
+    "year": 1990,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "East and West Germany formally reunite into a single sovereign nation, ending prolonged Cold War division."
+  },
+  {
+    "title": "Nelson Mandela Released from Prison",
+    "year": 1990,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Anti-apartheid leader Nelson Mandela walks free after twenty-seven years in prison, accelerating South Africa's democratic transition."
+  },
+  {
+    "title": "First Approved Human Gene Therapy",
+    "year": 1990,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Doctors perform the first approved human gene therapy on a young girl to treat severe immunodeficiency."
+  },
+  {
+    "title": "Adobe Photoshop Released",
+    "year": 1990,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Adobe releases Photoshop, giving photographers and designers powerful digital tools for manipulating and creating images."
+  },
+  {
+    "title": "Dissolution of the Soviet Union",
+    "year": 1991,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The Soviet Union formally dissolves into fifteen independent republics, ending the Cold War geopolitical order."
+  },
+  {
+    "title": "Operation Desert Storm",
+    "year": 1991,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "A United Nations coalition launches air and ground offensives to liberate Kuwait from Iraqi occupation."
+  },
+  {
+    "title": "Linux Kernel Announced",
+    "year": 1991,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Student Linus Torvalds releases the open-source Linux kernel, sparking a collaborative operating system powering servers worldwide."
+  },
+  {
+    "title": "Python Programming Language Released",
+    "year": 1991,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Guido van Rossum releases Python, emphasizing readable code and shaping modern software engineering and data science."
+  },
+  {
+    "title": "Lithium-Ion Battery Commercialized",
+    "year": 1991,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Sony commercializes rechargeable lithium-ion batteries, enabling lighter, longer-lasting portable electronics and modern electric vehicles."
+  },
+  {
+    "title": "Ötzi the Iceman Discovered",
+    "year": 1991,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Hikers uncover a naturally mummified Copper Age man frozen in an Alpine glacier between Austria and Italy."
+  },
+  {
+    "title": "Maastricht Treaty Signed",
+    "year": 1992,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "European leaders sign the Maastricht Treaty, establishing the European Union and paving the way for a single currency."
+  },
+  {
+    "title": "First SMS Text Message Sent",
+    "year": 1992,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Engineer Neil Papworth transmits the first SMS text message from a computer to a mobile telephone."
+  },
+  {
+    "title": "First Confirmed Exoplanets Discovered",
+    "year": 1992,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Astronomers Aleksander Wolszczan and Dale Frail confirm the first planets orbiting a star beyond our solar system."
+  },
+  {
+    "title": "Mosaic Web Browser Released",
+    "year": 1993,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Researchers release the Mosaic browser, bringing inline images and point-and-click navigation to early internet users."
+  },
+  {
+    "title": "Oslo Peace Accords Signed",
+    "year": 1993,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Israeli and Palestinian leaders sign historic peace agreements in Washington, establishing mutual recognition and self-governance frameworks."
+  },
+  {
+    "title": "High-Brightness Blue LED Invented",
+    "year": 1993,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Shuji Nakamura invents efficient blue light-emitting diodes, completing the color spectrum needed for energy-saving white LED lighting."
+  },
+  {
+    "title": "World Wide Web Released Royalty-Free",
+    "year": 1993,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "CERN places World Wide Web software into the public domain, fueling explosive global internet adoption."
+  },
+  {
+    "title": "End of South African Apartheid",
+    "year": 1994,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "South Africa holds its first multiracial democratic election, inaugurating Nelson Mandela as president and ending apartheid."
+  },
+  {
+    "title": "Rwandan Genocide",
+    "year": 1994,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Extremist militias slaughter hundreds of thousands of Tutsis and moderate Hutus during one hundred days of violence."
+  },
+  {
+    "title": "Channel Tunnel Opens",
+    "year": 1994,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "The undersea rail tunnel linking England and France opens, creating a fixed link beneath the English Channel."
+  },
+  {
+    "title": "QR Code Invented",
+    "year": 1994,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Japanese engineer Masahiro Hara invents the two-dimensional QR code to track automotive parts at high speed."
+  },
+  {
+    "title": "Sony PlayStation Console Launched",
+    "year": 1994,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Sony releases its PlayStation console, helping propel three-dimensional video gaming into mainstream global entertainment."
+  },
+  {
+    "title": "Chauvet Cave Paintings Discovered",
+    "year": 1994,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Speleologists discover France's Chauvet Cave, revealing remarkably preserved Paleolithic artworks depicting prehistoric lions, bears, and horses."
+  },
+  {
+    "title": "World Trade Organization Established",
+    "year": 1995,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The World Trade Organization begins operations in Geneva, establishing unified rules for international commerce and dispute resolution."
+  },
+  {
+    "title": "Dayton Peace Accords Finalized",
+    "year": 1995,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Negotiators finalize the Dayton Agreement in Ohio, ending the devastating Bosnian War in the Balkans."
+  },
+  {
+    "title": "DVD Optical Disc Format Announced",
+    "year": 1995,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Technology companies agree on the unified DVD standard, dramatically increasing optical storage capacity for digital video."
+  },
+  {
+    "title": "JavaScript Programming Language Created",
+    "year": 1995,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Brendan Eich creates JavaScript in ten days, turning static web pages into interactive software applications."
+  },
+  {
+    "title": "Dolly the Sheep Cloned",
+    "year": 1996,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Scottish scientists clone Dolly the sheep from an adult cell, proving specialized mammalian DNA can be reprogrammed."
+  },
+  {
+    "title": "USB Connectivity Standard Released",
+    "year": 1996,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Engineers release the Universal Serial Bus specification, replacing mismatched computer ports with one plug-and-play connector."
+  },
+  {
+    "title": "Comprehensive Nuclear-Test-Ban Treaty Adopted",
+    "year": 1996,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The United Nations General Assembly adopts a treaty prohibiting all nuclear weapon test explosions worldwide."
+  },
+  {
+    "title": "Combination Antiretroviral HIV Therapy",
+    "year": 1996,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Triple-drug antiretroviral therapy transforms HIV infection from an almost certain death sentence into a manageable chronic condition."
+  },
+  {
+    "title": "Handover of Hong Kong",
+    "year": 1997,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The United Kingdom transfers sovereignty over Hong Kong back to China under a special autonomy framework."
+  },
+  {
+    "title": "Deep Blue Defeats Garry Kasparov",
+    "year": 1997,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "IBM's Deep Blue supercomputer defeats reigning world chess champion Garry Kasparov in a landmark tournament match."
+  },
+  {
+    "title": "Kyoto Protocol Adopted",
+    "year": 1997,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Nations adopt the Kyoto Protocol in Japan, setting the first legally binding international greenhouse gas reduction targets."
+  },
+  {
+    "title": "Toyota Prius Hybrid Car Launched",
+    "year": 1997,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Toyota launches the Prius in Japan as the world's first mass-produced gasoline-electric hybrid passenger vehicle."
+  },
+  {
+    "title": "Good Friday Agreement Signed",
+    "year": 1998,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Negotiators sign the Good Friday Agreement, largely ending protracted sectarian conflict across Northern Ireland."
+  },
+  {
+    "title": "International Space Station Assembly Begins",
+    "year": 1998,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Space agencies launch and dock the first modules of the International Space Station in low Earth orbit."
+  },
+  {
+    "title": "Google Search Engine Founded",
+    "year": 1998,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Larry Page and Sergey Brin incorporate Google, introducing link-based search ranking that organizes the internet."
+  },
+  {
+    "title": "Viagra Approved for Medical Use",
+    "year": 1998,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Regulators approve sildenafil, originally tested for heart conditions, creating a widely prescribed treatment for erectile dysfunction."
+  },
+  {
+    "title": "Portable MP3 Players Debut",
+    "year": 1998,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Early flash-memory MP3 players hit consumer shelves, beginning the shift from physical discs to digital music files."
+  },
+  {
+    "title": "Euro Electronic Currency Launched",
+    "year": 1999,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Eleven European nations adopt the euro as an electronic accounting currency, forging a unified monetary zone."
+  },
+  {
+    "title": "Bluetooth Wireless Standard Released",
+    "year": 1999,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Engineers publish the first Bluetooth specification, enabling low-power short-range wireless connections between nearby devices."
+  },
+  {
+    "title": "Wi-Fi Wireless Networking Introduced",
+    "year": 1999,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Industry partners brand wireless local networking as Wi-Fi, bringing untethered internet access to homes and laptops."
+  },
+  {
+    "title": "Nonstop Round-the-World Balloon Flight",
+    "year": 1999,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Bertrand Piccard and Brian Jones complete the first nonstop circumnavigation of Earth in a hot-air balloon."
+  },
+  {
+    "title": "Human Genome Working Draft Completed",
+    "year": 2000,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "International researchers announce the first working draft mapping the entire sequence of human DNA."
+  },
+  {
+    "title": "Continuous Habitation Begins on ISS",
+    "year": 2000,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Expedition One astronauts dock with the International Space Station, beginning uninterrupted human presence in Earth orbit."
+  },
+  {
+    "title": "USB Flash Drive Commercialized",
+    "year": 2000,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Compact solid-state USB thumb drives enter the market, quickly replacing floppy disks for portable data storage."
+  },
+  {
+    "title": "Sydney Summer Olympics",
+    "year": 2000,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Australia hosts the Summer Olympics, highlighted by sprinter Cathy Freeman lighting the cauldron and winning gold."
+  },
+  {
+    "title": "September 11 Attacks",
+    "year": 2001,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Hijacked airliners strike the World Trade Center and Pentagon, reshaping global security and foreign policy."
+  },
+  {
+    "title": "Wikipedia Online Encyclopedia Launched",
+    "year": 2001,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Jimmy Wales and Larry Sanger launch Wikipedia, building a free multilingual encyclopedia edited collaboratively by volunteers."
+  },
+  {
+    "title": "Apple iPod Digital Player Released",
+    "year": 2001,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Apple unveils the iPod music player, putting a thousand digital songs into a sleek pocket-sized device."
+  },
+  {
+    "title": "Gleevec Targeted Cancer Drug Approved",
+    "year": 2001,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Medical regulators approve imatinib, pioneering precision molecular therapy that targets specific cancer-driving proteins in leukemia."
+  },
+  {
+    "title": "China Joins World Trade Organization",
+    "year": 2001,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "China enters the World Trade Organization, accelerating its rise as a central hub of global manufacturing."
+  },
+  {
+    "title": "War in Afghanistan Begins",
+    "year": 2001,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Coalition forces invade Afghanistan to topple the Taliban regime and dismantle al-Qaeda terrorist networks."
+  },
+  {
+    "title": "International Criminal Court Established",
+    "year": 2002,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The Rome Statute takes effect, establishing a permanent global tribunal to prosecute genocide and war crimes."
+  },
+  {
+    "title": "Roomba Robotic Vacuum Released",
+    "year": 2002,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "iRobot launches the autonomous Roomba vacuum cleaner, bringing practical home robotics into millions of households."
+  },
+  {
+    "title": "Poincaré Conjecture Proof Published",
+    "year": 2002,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Mathematician Grigori Perelman posts the landmark proof resolving the long-standing Poincaré Conjecture on three-dimensional spheres."
+  },
+  {
+    "title": "Iraq War Begins",
+    "year": 2003,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "A United States-led coalition invades Iraq, overthrowing Saddam Hussein and triggering prolonged regional instability."
+  },
+  {
+    "title": "Space Shuttle Columbia Disaster",
+    "year": 2003,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Space Shuttle Columbia disintegrates during atmospheric reentry, killing seven astronauts and hastening the shuttle program's retirement."
+  },
+  {
+    "title": "First Chinese Crewed Spaceflight",
+    "year": 2003,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Astronaut Yang Liwei orbits Earth aboard Shenzhou, making China the third nation to launch humans independently."
+  },
+  {
+    "title": "Human Genome Project Completed",
+    "year": 2003,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Scientists complete the finished sequence of the human genome ahead of schedule, transforming modern genetics."
+  },
+  {
+    "title": "Homo floresiensis Fossils Discovered",
+    "year": 2003,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Anthropologists unearth diminutive ancient hominin skeletons on Indonesia's Flores island, revealing an extinct human relative."
+  },
+  {
+    "title": "Mars Rovers Spirit and Opportunity Land",
+    "year": 2004,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Twin NASA rovers bounce onto Mars in cushioned airbags, uncovering geological evidence of ancient liquid water."
+  },
+  {
+    "title": "European Union Eastern Enlargement",
+    "year": 2004,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Ten mostly former Eastern Bloc nations join the European Union in its largest single geopolitical expansion."
+  },
+  {
+    "title": "Millau Viaduct Opens in France",
+    "year": 2004,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Norman Foster's cable-stayed Millau Viaduct opens across southern France as the world's tallest vehicular bridge."
+  },
+  {
+    "title": "Facebook Social Network Launched",
+    "year": 2004,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Mark Zuckerberg and college roommates launch Facebook, transforming online social networking, digital advertising, and public discourse."
+  },
+  {
+    "title": "Graphene Two-Dimensional Carbon Isolated",
+    "year": 2004,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Andre Geim and Konstantin Novoselov isolate single-atom-thick carbon sheets, unveiling an extraordinarily strong conductive nanomaterial."
+  },
+  {
+    "title": "YouTube Video Platform Launched",
+    "year": 2005,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Three former PayPal colleagues launch YouTube, transforming online video sharing, independent media, and global pop culture."
+  },
+  {
+    "title": "Huygens Probe Lands on Titan",
+    "year": 2005,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Europe's Huygens lander touches down on Saturn's moon Titan, capturing the farthest surface images ever recorded."
+  },
+  {
+    "title": "First Partial Face Transplant",
+    "year": 2005,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "French surgeons perform the world's first partial face transplant, pioneering complex reconstructive microsurgery for severe trauma."
+  },
+  {
+    "title": "Git Distributed Version Control Created",
+    "year": 2005,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Linus Torvalds creates Git to manage Linux kernel development, transforming collaborative software engineering worldwide."
+  },
+  {
+    "title": "Google Maps Navigation Launched",
+    "year": 2005,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Google launches an interactive web mapping platform, reshaping everyday travel, logistics, and location-based mobile services."
+  },
+  {
+    "title": "Pluto Reclassified as Dwarf Planet",
+    "year": 2006,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "The International Astronomical Union updates planetary definitions, reclassifying Pluto alongside Eris as a dwarf planet."
+  },
+  {
+    "title": "Twitter Microblogging Platform Launched",
+    "year": 2006,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Founders launch Twitter, introducing short real-time public posts that reshape journalism, politics, and online discourse."
+  },
+  {
+    "title": "Induced Pluripotent Stem Cells Created",
+    "year": 2006,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Shinya Yamanaka reprograms adult cells into embryonic-like stem cells, bypassing ethical barriers in regenerative medicine."
+  },
+  {
+    "title": "HPV Cancer-Preventing Vaccine Approved",
+    "year": 2006,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Health regulators approve the human papillomavirus vaccine, introducing immunization that prevents cervical and related cancers."
+  },
+  {
+    "title": "Three Gorges Dam Wall Completed",
+    "year": 2006,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Engineers finish the main concrete wall of China's Three Gorges Dam, creating Earth's largest hydroelectric structure."
+  },
+  {
+    "title": "Apple iPhone Unveiled",
+    "year": 2007,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Steve Jobs unveils the touchscreen iPhone, merging mobile computing, photography, and internet browsing into one device."
+  },
+  {
+    "title": "Amazon Kindle E-Reader Launched",
+    "year": 2007,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Amazon launches the Kindle electronic reader, popularizing wireless digital book downloads on paper-like screens."
+  },
+  {
+    "title": "Northwest Passage Opens Fully to Navigation",
+    "year": 2007,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Record Arctic sea-ice retreat opens the fabled Northwest Passage completely, underscoring accelerating polar climate warming."
+  },
+  {
+    "title": "Global Financial Crisis Erupts",
+    "year": 2008,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Lehman Brothers collapses amid subprime mortgage losses, triggering the worst global banking crisis since the Great Depression."
+  },
+  {
+    "title": "Barack Obama Elected US President",
+    "year": 2008,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "American voters elect Barack Obama as the first African American president of the United States."
+  },
+  {
+    "title": "Large Hadron Collider Activated",
+    "year": 2008,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Physicists circulate the first proton beams inside CERN's underground Large Hadron Collider beneath Switzerland and France."
+  },
+  {
+    "title": "Bitcoin Blockchain Whitepaper Published",
+    "year": 2008,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Pseudonymous author Satoshi Nakamoto publishes the Bitcoin whitepaper, proposing a decentralized digital currency secured by cryptography."
+  },
+  {
+    "title": "Spotify Music Streaming Launched",
+    "year": 2008,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Daniel Ek and Martin Lorentzon launch Spotify, shifting recorded music consumption from downloads to on-demand streaming."
+  },
+  {
+    "title": "Kepler Space Telescope Launched",
+    "year": 2009,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA launches the Kepler spacecraft, discovering thousands of exoplanets and proving planets outnumber stars."
+  },
+  {
+    "title": "H1N1 Swine Flu Pandemic",
+    "year": 2009,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "A novel influenza strain spreads rapidly worldwide, prompting the World Health Organization to declare a global pandemic."
+  },
+  {
+    "title": "Commercial 4G LTE Network Launched",
+    "year": 2009,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nordic carriers launch the world's first commercial 4G LTE networks, enabling high-speed mobile video and app ecosystems."
+  },
+  {
+    "title": "Minecraft Sandbox Game Debuts",
+    "year": 2009,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Markus Persson releases the initial version of Minecraft, building a blocky sandbox phenomenon that shapes digital creativity."
+  },
+  {
+    "title": "Burj Khalifa Opens in Dubai",
+    "year": 2010,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Dubai opens the soaring Burj Khalifa, shattering architectural height records as the world's tallest skyscraper."
+  },
+  {
+    "title": "Arab Spring Begins in Tunisia",
+    "year": 2010,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Popular protests in Tunisia ignite the Arab Spring, toppling authoritarian regimes and reshaping Middle Eastern politics."
+  },
+  {
+    "title": "First Synthetic Bacterial Cell Created",
+    "year": 2010,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Craig Venter's team builds a living bacterial cell controlled entirely by a chemically synthesized genome."
+  },
+  {
+    "title": "Apple iPad Tablet Released",
+    "year": 2010,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Apple introduces the iPad tablet computer, creating a widespread market for touch-driven slate computing devices."
+  },
+  {
+    "title": "Instagram Photo App Launched",
+    "year": 2010,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Kevin Systrom and Mike Krieger launch Instagram, transforming mobile photography and visual social media culture."
+  },
+  {
+    "title": "Fukushima Nuclear Disaster",
+    "year": 2011,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "A massive undersea earthquake and tsunami trigger reactor meltdowns at Japan's Fukushima Daiichi nuclear power plant."
+  },
+  {
+    "title": "Death of Osama bin Laden",
+    "year": 2011,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "United States special forces kill al-Qaeda leader Osama bin Laden during a nighttime raid in Pakistan."
+  },
+  {
+    "title": "IBM Watson Wins Jeopardy! Tournament",
+    "year": 2011,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "IBM's Watson computer defeats human champions on Jeopardy!, demonstrating breakthroughs in natural language question answering."
+  },
+  {
+    "title": "Siri Voice Assistant Launched",
+    "year": 2011,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Apple integrates the Siri conversational voice assistant into smartphones, popularizing everyday spoken human-computer interaction."
+  },
+  {
+    "title": "Higgs Boson Discovered at CERN",
+    "year": 2012,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Physicists at CERN announce discovering the Higgs boson, confirming the mechanism that gives fundamental particles mass."
+  },
+  {
+    "title": "CRISPR-Cas9 Gene Editing Demonstrated",
+    "year": 2012,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Jennifer Doudna and Emmanuelle Charpentier demonstrate programmable CRISPR gene editing, revolutionizing biotechnology and genetic medicine."
+  },
+  {
+    "title": "Curiosity Rover Lands on Mars",
+    "year": 2012,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA lowers the nuclear-powered Curiosity rover onto Mars using a rocket-powered sky crane maneuver."
+  },
+  {
+    "title": "AlexNet Deep Learning Breakthrough",
+    "year": 2012,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "Researchers train the AlexNet neural network on graphics chips, sparking the modern deep-learning artificial intelligence boom."
+  },
+  {
+    "title": "Deepsea Challenger Reaches Mariana Trench",
+    "year": 2012,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "James Cameron pilots the Deepsea Challenger submersible solo to the deepest point of Earth's oceans."
+  },
+  {
+    "title": "Voyager 1 Confirmed in Interstellar Space",
+    "year": 2013,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA confirms that Voyager One has crossed the heliopause, becoming the first spacecraft in interstellar space."
+  },
+  {
+    "title": "Chelyabinsk Meteor Airburst",
+    "year": 2013,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "A house-sized asteroid explodes over Russia, injuring over a thousand people and spotlighting planetary defense."
+  },
+  {
+    "title": "First Lab-Grown Burger Cooked",
+    "year": 2013,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Scientists unveil and cook the world's first beef burger cultured directly from cow stem cells."
+  },
+  {
+    "title": "Ethereum Blockchain Whitepaper Published",
+    "year": 2013,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Programmer Vitalik Buterin publishes the Ethereum whitepaper, introducing programmable smart contracts on a decentralized blockchain."
+  },
+  {
+    "title": "Rosetta Probe Lands on Comet",
+    "year": 2014,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Europe's Rosetta mission deploys the Philae lander onto a speeding comet, achieving a historic spaceflight first."
+  },
+  {
+    "title": "Annexation of Crimea",
+    "year": 2014,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Russian forces seize Crimea from Ukraine, triggering international sanctions and Europe's sharpest geopolitical crisis in generations."
+  },
+  {
+    "title": "West African Ebola Epidemic",
+    "year": 2014,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "A devastating Ebola outbreak sweeps through Guinea, Liberia, and Sierra Leone, spurring rapid international vaccine development."
+  },
+  {
+    "title": "Amazon Echo Smart Speaker Launched",
+    "year": 2014,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Amazon introduces the voice-controlled Echo speaker with Alexa, bringing ambient smart home assistants into living rooms."
+  },
+  {
+    "title": "Paris Climate Agreement Adopted",
+    "year": 2015,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Nearly two hundred nations adopt the Paris Agreement, committing to limit global warming well below two degrees."
+  },
+  {
+    "title": "New Horizons Flies Past Pluto",
+    "year": 2015,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA's New Horizons spacecraft sweeps past Pluto, revealing nitrogen glaciers and towering mountains of water ice."
+  },
+  {
+    "title": "SpaceX Lands Orbital Rocket Booster",
+    "year": 2015,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "SpaceX successfully lands an orbital Falcon booster upright, proving reusable rocketry can dramatically cut launch costs."
+  },
+  {
+    "title": "Gravitational Waves First Detected",
+    "year": 2015,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "LIGO detectors record faint spacetime ripples from colliding black holes, confirming Albert Einstein's general relativity prediction."
+  },
+  {
+    "title": "AlphaGo Defeats Go Champion",
+    "year": 2016,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "DeepMind's AlphaGo program defeats grandmaster Lee Sedol in Seoul, mastering intuition in an ancient board game."
+  },
+  {
+    "title": "Brexit Referendum Vote",
+    "year": 2016,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "British voters narrowly choose to leave the European Union, initiating years of complex political and trade negotiations."
+  },
+  {
+    "title": "TikTok Short-Video App Launched",
+    "year": 2016,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "ByteDance launches the short-form video platform that evolves into TikTok, transforming global music and social media."
+  },
+  {
+    "title": "Solar Impulse Circumnavigates the Globe",
+    "year": 2016,
+    "type": "invention",
+    "category": "Exploration",
+    "summary": "Solar Impulse completes the first round-the-world flight powered solely by sunlight, demonstrating clean long-range aviation potential."
+  },
+  {
+    "title": "Transformer AI Architecture Introduced",
+    "year": 2017,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "Google researchers introduce the Transformer neural architecture, enabling modern large language models and generative artificial intelligence."
+  },
+  {
+    "title": "First Neutron Star Collision Observed",
+    "year": 2017,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Astronomers detect gravitational waves and light from merging neutron stars, revealing how heavy gold atoms form."
+  },
+  {
+    "title": "CAR-T Cancer Immunotherapy Approved",
+    "year": 2017,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Medical regulators approve the first engineered CAR-T cell therapy, reprogramming patients' immune cells to attack leukemia."
+  },
+  {
+    "title": "Cassini Plunges Into Saturn",
+    "year": 2017,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA's Cassini spacecraft ends its Saturn exploration by diving deliberately into the ringed planet's thick atmosphere."
+  },
+  {
+    "title": "Nintendo Switch Hybrid Console Released",
+    "year": 2017,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Nintendo launches the Switch, unifying home television gaming and handheld portable play in one modular device."
+  },
+  {
+    "title": "Gene-Edited Babies Controversy",
+    "year": 2018,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "Scientist He Jiankui announces creating the first gene-edited human babies, sparking global ethical condemnation and stricter oversight."
+  },
+  {
+    "title": "AlphaFold Protein Folding Debut",
+    "year": 2018,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "DeepMind introduces AlphaFold, demonstrating artificial intelligence can predict complex three-dimensional protein structures from amino acid sequences."
+  },
+  {
+    "title": "Parker Solar Probe Launched",
+    "year": 2018,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "NASA launches the Parker Solar Probe on an unprecedented mission to fly directly through the Sun's corona."
+  },
+  {
+    "title": "First Direct Image of a Black Hole",
+    "year": 2019,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "The Event Horizon Telescope releases humanity's first direct image of a supermassive black hole's glowing shadow."
+  },
+  {
+    "title": "Chang'e 4 Lands on Lunar Far Side",
+    "year": 2019,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "China's Chang'e Four spacecraft achieves the first soft landing on the Moon's unexplored far side."
+  },
+  {
+    "title": "Notre-Dame Cathedral Fire",
+    "year": 2019,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "A devastating fire destroys the medieval timber roof and spire of Paris's historic Notre-Dame Cathedral."
+  },
+  {
+    "title": "Quantum Supremacy Demonstrated by Sycamore",
+    "year": 2019,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Google's Sycamore quantum processor completes a specialized sampling calculation far faster than classical supercomputers."
+  },
+  {
+    "title": "Commercial 5G Mobile Networks Launch",
+    "year": 2019,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Telecom carriers launch the first commercial fifth-generation cellular networks, delivering ultra-fast low-latency wireless connectivity."
+  },
+  {
+    "title": "COVID-19 Global Pandemic Declared",
+    "year": 2020,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "The World Health Organization declares a global pandemic as a novel coronavirus halts travel and commerce worldwide."
+  },
+  {
+    "title": "First mRNA Vaccines Authorized",
+    "year": 2020,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Health regulators authorize mRNA vaccines against coronavirus, inaugurating a programmable new era in infectious disease prevention."
+  },
+  {
+    "title": "SpaceX Launches First Crewed Dragon Flight",
+    "year": 2020,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "SpaceX carries NASA astronauts to orbit, restoring human spaceflight from American soil using private commercial spacecraft."
+  },
+  {
+    "title": "George Floyd Protests Spread Globally",
+    "year": 2020,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Demonstrations against police brutality erupt across the United States and worldwide, prompting sweeping racial justice debates."
+  },
+  {
+    "title": "GPT-3 Language Model Released",
+    "year": 2020,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "OpenAI releases a massive generative language model capable of writing essays, code, and fluent human-like dialogue."
+  },
+  {
+    "title": "James Webb Space Telescope Launched",
+    "year": 2021,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "An Ariane Five rocket launches the James Webb Space Telescope to study cosmic dawn in infrared light."
+  },
+  {
+    "title": "Ingenuity Achieves First Flight on Mars",
+    "year": 2021,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "NASA's miniature Ingenuity helicopter lifts off from Martian soil, proving powered aerodynamic flight on another world."
+  },
+  {
+    "title": "Fall of Kabul to the Taliban",
+    "year": 2021,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Taliban fighters capture Kabul as international forces withdraw, ending a prolonged military conflict in Afghanistan."
+  },
+  {
+    "title": "First Malaria Vaccine Recommended",
+    "year": 2021,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "The World Health Organization recommends widespread deployment of the first vaccine protecting children against deadly malaria."
+  },
+  {
+    "title": "Russian Invasion of Ukraine",
+    "year": 2022,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Russia launches a full-scale invasion of Ukraine, triggering Europe's largest armed conflict since World War Two."
+  },
+  {
+    "title": "ChatGPT Conversational AI Launched",
+    "year": 2022,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "OpenAI releases ChatGPT to the public, sparking rapid global adoption of conversational generative artificial intelligence."
+  },
+  {
+    "title": "First Fusion Ignition Net Energy Gain",
+    "year": 2022,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Researchers at the National Ignition Facility achieve controlled fusion ignition, producing more energy than lasers delivered."
+  },
+  {
+    "title": "DART Spacecraft Deflects an Asteroid",
+    "year": 2022,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA intentionally crashes the DART probe into asteroid Dimorphos, successfully altering its orbital path around Didymos."
+  },
+  {
+    "title": "Wreck of Endurance Discovered",
+    "year": 2022,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Underwater drones locate Ernest Shackleton's sunken ship Endurance remarkably preserved beneath Antarctic Weddell Sea ice."
+  },
+  {
+    "title": "First CRISPR Gene Therapy Approved",
+    "year": 2023,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Regulators approve Casgevy, the world's first CRISPR gene-editing medicine, offering a functional cure for sickle cell disease."
+  },
+  {
+    "title": "Chandrayaan-3 Lands Near Lunar South Pole",
+    "year": 2023,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "India's Chandrayaan-Three becomes the first spacecraft to land safely near the Moon's rugged south polar region."
+  },
+  {
+    "title": "Gaza War Begins",
+    "year": 2023,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Following deadly Hamas attacks on Israel, devastating military conflict erupts across Gaza and the wider Middle East."
+  },
+  {
+    "title": "Sphere Entertainment Venue Opens",
+    "year": 2023,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Las Vegas opens the spherical Sphere arena, wrapped inside and out with towering programmable LED screens."
+  },
+  {
+    "title": "GPT-4 Multimodal Model Released",
+    "year": 2023,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "OpenAI launches GPT-Four, advancing multimodal reasoning across text and images in frontier artificial intelligence systems."
+  },
+  {
+    "title": "Odysseus Achieves Commercial Moon Landing",
+    "year": 2024,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Intuitive Machines lands its Odysseus spacecraft near the lunar south pole, achieving the first commercial Moon touchdown."
+  },
+  {
+    "title": "Neuralink Implants First Human Brain Chip",
+    "year": 2024,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Surgeons implant a wireless Neuralink brain-computer interface into a paralyzed patient, enabling cursor control by thought."
+  },
+  {
+    "title": "AlphaFold 3 Molecular Predictor Released",
+    "year": 2024,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "DeepMind releases AlphaFold Three, modeling how proteins interact with genetic molecules and candidate drug compounds."
+  },
+  {
+    "title": "Fall of the Assad Regime",
+    "year": 2024,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Rebel offensives sweep across Syria, toppling Bashar al-Assad's dictatorship after prolonged civil war and authoritarian rule."
+  },
+  {
+    "title": "Willow Quantum Processor Unveiled",
+    "year": 2024,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Google unveils the Willow quantum processor, demonstrating exponential error reduction as qubit arrays scale upward."
+  },
+  {
+    "title": "DeepSeek-R1 Open Reasoning AI Released",
+    "year": 2025,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese lab DeepSeek releases its open-weight reasoning model, rivaling frontier systems at dramatically lower training cost."
+  },
+  {
+    "title": "Lariocidin Lasso Peptide Antibiotic Discovered",
+    "year": 2025,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Scientists discover lariocidin, a novel lasso peptide antibiotic targeting drug-resistant bacteria through an unexpected ribosomal mechanism."
+  },
+  {
+    "title": "Personalized CRISPR Treats Infant Disorder",
+    "year": 2025,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Doctors successfully treat an infant with a fatal genetic liver disorder using custom-built CRISPR base editing."
+  },
+  {
+    "title": "Blue Ghost Commercial Lunar Landing",
+    "year": 2025,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Firefly Aerospace's Blue Ghost lander touches down softly on the Moon's Mare Crisium for NASA science."
+  },
+  {
+    "title": "Papal Conclave Elects Pope Leo XIV",
+    "year": 2025,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Cardinals gather at the Vatican following Pope Francis's death and elect Robert Prevost as Pope Leo."
+  },
+  {
+    "title": "Vera C. Rubin Observatory First Light",
+    "year": 2025,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Chile's Vera Rubin Observatory captures its first sky survey images using a massive three-gigapixel digital camera."
+  },
+  {
+    "title": "Nintendo Switch 2 Console Released",
+    "year": 2025,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Nintendo launches the Switch Two console with magnetic controllers and upgraded hardware, continuing hybrid handheld-television gaming."
+  },
+  {
+    "title": "Artemis II Crew Flies Around Moon",
+    "year": 2026,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Four astronauts aboard Orion fly around the Moon, marking humanity's first crewed deep-space voyage in generations."
+  },
+  {
+    "title": "Nancy Grace Roman Space Telescope Launched",
+    "year": 2026,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "NASA launches the wide-field infrared Roman Space Telescope to map dark energy and distant exoplanets."
+  },
+  {
+    "title": "High Seas Treaty Enters Into Force",
+    "year": 2026,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "A landmark United Nations ocean treaty takes legal effect, creating enforceable protections for international marine waters."
+  },
+  {
+    "title": "Bulgaria Adopts the Euro Currency",
+    "year": 2026,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Bulgaria officially adopts the euro, expanding Europe's single currency zone to twenty-one member states."
+  },
+  {
+    "title": "BepiColombo Enters Mercury Orbit",
+    "year": 2026,
+    "type": "event",
+    "category": "Space & Tech",
+    "summary": "Joint European and Japanese orbiters enter orbit around Mercury to map the innermost planet's surface and magnetosphere."
+  },
+  {
+    "title": "Daraxonrasib Pancreatic Cancer Therapy Approved",
+    "year": 2026,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Regulators approve daraxonrasib, a targeted RAS inhibitor nearly doubling median survival in metastatic pancreatic cancer."
+  },
+  {
+    "title": "Bepirovirsen Chronic Hepatitis B Cure Approved",
+    "year": 2026,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Health regulators approve bepirovirsen, delivering a finite treatment capable of functionally curing chronic hepatitis B."
+  },
+  {
+    "title": "SpaceX Starship Catches Upper Stage",
+    "year": 2026,
+    "type": "invention",
+    "category": "Space & Tech",
+    "summary": "SpaceX catches both a Super Heavy booster and orbital Starship stage, achieving full heavy-lift rocket reusability."
+  }
+]

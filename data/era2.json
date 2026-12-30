@@ -1,0 +1,1507 @@
+[
+  {
+    "title": "Teotihuacan Reaches Peak Population",
+    "year": 500,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "The Mesoamerican metropolis grows into one of the largest cities on Earth, famed for monumental stepped pyramids."
+  },
+  {
+    "title": "Justinian I Becomes Byzantine Emperor",
+    "year": 527,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Justinian ascends the throne in Constantinople, launching ambitious military campaigns to reconquer former Western Roman territories."
+  },
+  {
+    "title": "Justinian Code Issued",
+    "year": 529,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Emperor Justinian publishes a comprehensive revision of Roman law that shapes European jurisprudence for many generations."
+  },
+  {
+    "title": "Nika Riots in Constantinople",
+    "year": 532,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Rival chariot-racing factions unite in a massive uprising that nearly topples Emperor Justinian before brutal military suppression."
+  },
+  {
+    "title": "Completion of Hagia Sophia",
+    "year": 537,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Byzantine architects Anthemius and Isidore finish Constantinople's colossal domed cathedral, a marvel of pendentive stone engineering."
+  },
+  {
+    "title": "Outbreak of the Plague of Justinian",
+    "year": 541,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "Bubonic plague strikes Constantinople and the Mediterranean world, devastating urban populations and weakening the Byzantine Empire."
+  },
+  {
+    "title": "Invention of Chaturanga in India",
+    "year": 550,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Indian strategists develop a four-division board game that becomes the direct historical ancestor of modern chess."
+  },
+  {
+    "title": "Silk Cultivation Reaches Byzantium",
+    "year": 552,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Monks smuggle silkworm eggs to Constantinople in hollow canes, ending China's long monopoly on silk production."
+  },
+  {
+    "title": "Birth of the Prophet Muhammad",
+    "year": 570,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Born in Mecca, Muhammad later receives spiritual revelations that form the foundation of the Islamic faith."
+  },
+  {
+    "title": "Founding of the Sui Dynasty",
+    "year": 581,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Emperor Wen reunifies China after long fragmentation, restoring centralized imperial rule across northern and southern realms."
+  },
+  {
+    "title": "Toilet Paper Recorded in China",
+    "year": 589,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese scholar Yan Zhitui documents the everyday use of soft paper sheets for personal hygiene at court."
+  },
+  {
+    "title": "Panemone Windmills Built in Persia",
+    "year": 600,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Persian engineers build vertical-axis windmills with reed sails to grind grain and pump water across arid plains."
+  },
+  {
+    "title": "Zhaozhou Open-Spandrel Arch Bridge",
+    "year": 605,
+    "type": "invention",
+    "category": "Architecture",
+    "summary": "Chinese engineer Li Chun builds a pioneering open-spandrel stone arch bridge that withstands floods across the Xiao River."
+  },
+  {
+    "title": "Grand Canal Linked Across China",
+    "year": 608,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Sui laborers connect northern and southern waterways, transforming Chinese trade, grain transport, and imperial political unity."
+  },
+  {
+    "title": "Heavy Moldboard Plow Adopted in Europe",
+    "year": 610,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Iron-tipped wheeled plows turn dense northern European clay soils, dramatically boosting medieval grain harvests and populations."
+  },
+  {
+    "title": "Founding of the Tang Dynasty",
+    "year": 618,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Li Yuan establishes the Tang Dynasty, ushering in a cosmopolitan golden age of Chinese poetry, law, and trade."
+  },
+  {
+    "title": "The Hijra to Medina",
+    "year": 622,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Muhammad and his followers migrate from Mecca to Medina, marking the foundational turning point of the Islamic calendar."
+  },
+  {
+    "title": "Brahmagupta Defines Rules for Zero",
+    "year": 628,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Indian mathematician Brahmagupta writes explicit arithmetic rules for computing with zero as a number and negative quantities."
+  },
+  {
+    "title": "Battle of Yarmouk",
+    "year": 636,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Arab Muslim forces decisively defeat the Byzantine army, opening Syria and the Levant to rapid Islamic expansion."
+  },
+  {
+    "title": "Taika Reforms in Japan",
+    "year": 645,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Japanese imperial court leaders adopt Chinese-style centralized bureaucracy, written legal codes, land distribution, and taxation systems."
+  },
+  {
+    "title": "Woodblock Printing Emerges in Tang China",
+    "year": 650,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese artisans carve entire text pages onto wooden blocks to reproduce Buddhist scriptures and official imperial decrees."
+  },
+  {
+    "title": "Rise of the Umayyad Caliphate",
+    "year": 661,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Mu'awiya I establishes the Umayyad Dynasty in Damascus, extending Islamic rule from Iberia to Central Asia."
+  },
+  {
+    "title": "Invention of Greek Fire",
+    "year": 672,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Byzantine chemist Callinicus develops a naval incendiary weapon that burns fiercely on water to defend Constantinople."
+  },
+  {
+    "title": "Silla Unifies the Korean Peninsula",
+    "year": 676,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The Kingdom of Silla expels Tang forces and unites Korea's rival kingdoms under a single royal crown."
+  },
+  {
+    "title": "Temple of the Inscriptions Completed",
+    "year": 683,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Maya builders at Palenque finish the towering funerary pyramid housing the richly carved tomb of ruler Pakal."
+  },
+  {
+    "title": "Completion of the Dome of the Rock",
+    "year": 691,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Umayyad Caliph Abd al-Malik finishes Jerusalem's gilded octagonal shrine, a masterpiece of early Islamic monumental architecture."
+  },
+  {
+    "title": "Porcelain Perfected in Tang China",
+    "year": 700,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese kiln masters fire translucent white porcelain from fine kaolin clay at extraordinarily high furnace temperatures."
+  },
+  {
+    "title": "Umayyad Invasion of Iberia",
+    "year": 711,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Tariq ibn Ziyad leads Berber and Arab forces across Gibraltar, toppling the Visigothic Kingdom of Spain."
+  },
+  {
+    "title": "Yi Xing Water-Driven Escapement Clock",
+    "year": 725,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese monk Yi Xing builds a hydraulic celestial globe regulated by an early mechanical escapement mechanism."
+  },
+  {
+    "title": "Battle of Tours",
+    "year": 732,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Frankish commander Charles Martel halts an Umayyad advance in Gaul, securing Frankish dominance in Western Europe."
+  },
+  {
+    "title": "Abbasid Revolution",
+    "year": 750,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Rebel forces overthrow the Umayyad Dynasty and establish the Abbasid Caliphate across Mesopotamia, Persia, and North Africa."
+  },
+  {
+    "title": "Battle of Talas",
+    "year": 751,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Tang Chinese and Abbasid armies clash in Central Asia, accelerating the westward spread of Chinese papermaking crafts."
+  },
+  {
+    "title": "Founding of Baghdad",
+    "year": 762,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Abbasid Caliph al-Mansur builds the circular city of Baghdad, soon a glittering global hub of science and commerce."
+  },
+  {
+    "title": "Great Mosque of Córdoba Begun",
+    "year": 785,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Umayyad ruler Abd al-Rahman I begins constructing Córdoba's hypostyle prayer hall with iconic double-tiered striped arches."
+  },
+  {
+    "title": "Viking Raid on Lindisfarne",
+    "year": 793,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Norse raiders plunder the wealthy English island monastery of Lindisfarne, heralding the dramatic onset of Viking expansion."
+  },
+  {
+    "title": "Heian-kyo Becomes Japan's Capital",
+    "year": 794,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Emperor Kanmu moves Japan's capital to Heian-kyo, inaugurating a refined aristocratic era of literature and court art."
+  },
+  {
+    "title": "Coronation of Charlemagne",
+    "year": 800,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Pope Leo III crowns Frankish king Charlemagne Emperor of the Romans in Rome, reviving the western imperial title."
+  },
+  {
+    "title": "Al-Khwarizmi Publishes Treatise on Algebra",
+    "year": 820,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Persian mathematician al-Khwarizmi writes a foundational book introducing systematic balancing methods for solving linear and quadratic equations."
+  },
+  {
+    "title": "Borobudur Temple Completed",
+    "year": 825,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Sailendra Dynasty artisans in Java finish the monumental stepped Buddhist stupa adorned with thousands of stone relief panels."
+  },
+  {
+    "title": "House of Wisdom Flourishes in Baghdad",
+    "year": 830,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Caliph al-Ma'mun sponsors Baghdad's premier scholarly academy, translating Greek, Persian, and Indian scientific texts into Arabic."
+  },
+  {
+    "title": "Treaty of Verdun",
+    "year": 843,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Charlemagne's grandsons divide the Carolingian Empire into three kingdoms, shaping the future borders of France and Germany."
+  },
+  {
+    "title": "Gunpowder Formula Discovered in China",
+    "year": 850,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese Daoist alchemists seeking an elixir of immortality accidentally combine saltpeter, charcoal, and sulfur into explosive powder."
+  },
+  {
+    "title": "University of al-Qarawiyyin Founded",
+    "year": 859,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Fatima al-Fihri establishes a mosque and learning center in Fez that grows into the oldest continually operating university."
+  },
+  {
+    "title": "Creation of the Glagolitic Alphabet",
+    "year": 863,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Byzantine missionaries Cyril and Methodius devise a specialized Slavic alphabet to translate Christian scriptures for Moravian converts."
+  },
+  {
+    "title": "Diamond Sutra Printed in China",
+    "year": 868,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Artisans produce the oldest surviving dated printed book using carved wooden blocks and ink on paper scrolls."
+  },
+  {
+    "title": "Oleg Establishes Kievan Rus",
+    "year": 882,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Varangian ruler Oleg captures Kiev and unites East Slavic tribes along lucrative Baltic-to-Black-Sea river trade routes."
+  },
+  {
+    "title": "Al-Razi Distinguishes Smallpox and Measles",
+    "year": 900,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Persian physician al-Razi writes the first clinical treatise differentiating smallpox from measles through systematic bedside observation."
+  },
+  {
+    "title": "Fall of the Tang Dynasty",
+    "year": 907,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Warlord Zhu Wen deposes the last Tang emperor, fragmenting China into competing regional kingdoms and brief dynasties."
+  },
+  {
+    "title": "Caliphate of Córdoba Proclaimed",
+    "year": 929,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Abd al-Rahman III declares himself caliph, making Islamic Córdoba a wealthy European beacon of scholarship and architecture."
+  },
+  {
+    "title": "Founding of the Song Dynasty",
+    "year": 960,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "General Zhao Kuangyin reunifies China, launching a dynamic era of urban commerce, civil exams, and technological innovation."
+  },
+  {
+    "title": "Otto I Crowned Holy Roman Emperor",
+    "year": 962,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "German king Otto the Great revives the western imperial crown in Rome, anchoring the Holy Roman Empire."
+  },
+  {
+    "title": "Fatimids Found the City of Cairo",
+    "year": 969,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "North African Fatimid rulers conquer Egypt and establish Cairo as their fortified royal capital beside the Nile."
+  },
+  {
+    "title": "Erik the Red Discovers Greenland",
+    "year": 982,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Banished Norse explorer Erik the Red charts Greenland's icy coast and establishes enduring Viking farming settlements there."
+  },
+  {
+    "title": "Pound Canal Lock Invented in China",
+    "year": 984,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Song engineer Qiao Weiyue designs dual-gate canal locks that safely lift heavy barges across steep elevation changes."
+  },
+  {
+    "title": "Christianization of Kievan Rus",
+    "year": 988,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Prince Vladimir of Kiev adopts Orthodox Christianity, deeply aligning East Slavic culture and architecture with Byzantium."
+  },
+  {
+    "title": "Leif Erikson Reaches Vinland",
+    "year": 1000,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Norse navigator Leif Erikson sails west from Greenland and lands on the forested shores of North America."
+  },
+  {
+    "title": "Al-Zahrawi Designs Surgical Instruments",
+    "year": 1000,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Andalusian surgeon al-Zahrawi illustrates over two hundred specialized scalpels, forceps, and catgut sutures in his medical encyclopedia."
+  },
+  {
+    "title": "The Tale of Genji Written",
+    "year": 1008,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Japanese noblewoman Murasaki Shikibu completes her sweeping courtly narrative, widely celebrated as the world's first psychological novel."
+  },
+  {
+    "title": "Alhazen Publishes the Book of Optics",
+    "year": 1021,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Arab scientist Ibn al-Haytham proves vision occurs when light enters the eye using controlled dark-chamber experiments."
+  },
+  {
+    "title": "Official Paper Money Issued in Song China",
+    "year": 1023,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "The Song imperial government issues Jiaozi banknotes, establishing the world's first state-backed paper currency system."
+  },
+  {
+    "title": "Avicenna Completes The Canon of Medicine",
+    "year": 1025,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Persian polymath Ibn Sina compiles a systematic five-volume medical encyclopedia studied across Islamic and European universities."
+  },
+  {
+    "title": "Chola Naval Expedition Across Southeast Asia",
+    "year": 1025,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "South Indian Chola warships raid Srivijaya maritime ports, expanding Tamil trade dominance across the Bay of Bengal."
+  },
+  {
+    "title": "Movable Ceramic Type Invented by Bi Sheng",
+    "year": 1041,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese artisan Bi Sheng crafts reusable baked-clay characters, allowing printers to rearrange text without carving fresh blocks."
+  },
+  {
+    "title": "First Printed Gunpowder Formulas Published",
+    "year": 1044,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Song military manual Wujing Zongyao documents chemical recipes for early gunpowder bombs, rockets, and incendiary arrows."
+  },
+  {
+    "title": "The Great East-West Schism",
+    "year": 1054,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Mutual papal and patriarchal excommunications permanently divide Christianity into the Roman Catholic and Eastern Orthodox churches."
+  },
+  {
+    "title": "Norman Conquest of England",
+    "year": 1066,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Duke William of Normandy defeats King Harold at Hastings, transforming English language, feudal law, and royal nobility."
+  },
+  {
+    "title": "Almoravid Capture of Koumbi Saleh",
+    "year": 1076,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "North African Almoravid forces sack Ghana's capital, weakening the gold-rich West African Empire of Ghana."
+  },
+  {
+    "title": "Shen Kuo Describes Magnetic Compass",
+    "year": 1088,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese polymath Shen Kuo documents magnetized needles used for directional orientation and explains magnetic declination."
+  },
+  {
+    "title": "Founding of the University of Bologna",
+    "year": 1088,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Legal scholars in northern Italy organize an autonomous guild of students, forming Europe's oldest continually operating university."
+  },
+  {
+    "title": "Su Song Builds Astronomical Clocktower",
+    "year": 1092,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Song polymath Su Song completes a water-powered clocktower featuring an escapement drive and rotating celestial armillary sphere."
+  },
+  {
+    "title": "Council of Clermont Launches First Crusade",
+    "year": 1095,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Pope Urban II urges European knights to march east and seize Jerusalem from Muslim territorial control."
+  },
+  {
+    "title": "Crusaders Capture Jerusalem",
+    "year": 1099,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "European forces breach Jerusalem's walls after a brutal siege and carve out Crusader states across the Levant."
+  },
+  {
+    "title": "Watertight Bulkheads Used on Chinese Junks",
+    "year": 1100,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Chinese shipwrights divide wooden hulls into sealed compartments so localized leaks cannot sink ocean-going merchant vessels."
+  },
+  {
+    "title": "Earliest Carved Illustration of a Cannon",
+    "year": 1128,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Stone relief sculptures at Dazu in Sichuan depict a figure firing a vase-shaped gunpowder cannon."
+  },
+  {
+    "title": "Construction of Angkor Wat",
+    "year": 1130,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Khmer King Suryavarman II builds Cambodia's colossal moat-ringed temple complex, later revered as a grand Buddhist monument."
+  },
+  {
+    "title": "Paper Mills Established in Islamic Spain",
+    "year": 1150,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Craftsmen in Xàtiva operate water-powered stamping mills that introduce affordable rag-paper manufacturing into Western Europe."
+  },
+  {
+    "title": "Notre-Dame de Paris Begun",
+    "year": 1163,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Parisian builders lay the foundation stone for a soaring Gothic cathedral famed for external flying buttresses."
+  },
+  {
+    "title": "Stern-Post Rudder Adopted in Europe",
+    "year": 1180,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Medieval shipbuilders attach hinged rudders along vessel sterns, replacing side steering oars on heavy northern cogs."
+  },
+  {
+    "title": "Post Windmill Developed in Europe",
+    "year": 1185,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "European millers mount pivoting timber millhouses on sturdy oak posts to catch shifting winds for grinding grain."
+  },
+  {
+    "title": "Saladin Recaptures Jerusalem",
+    "year": 1187,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Sultan Saladin defeats Crusader armies at Hattin and retakes Jerusalem while sparing the city's Christian inhabitants."
+  },
+  {
+    "title": "Dry Pivot Mariner's Compass Described",
+    "year": 1190,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "European scholar Alexander Neckam describes magnetized needles balanced on pivots to guide ships under overcast skies."
+  },
+  {
+    "title": "Kamakura Shogunate Formally Established",
+    "year": 1192,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Minamoto no Yoritomo receives the title of shogun, inaugurating a long era of military samurai rule in Japan."
+  },
+  {
+    "title": "Great Zimbabwe Stone Enclosures Built",
+    "year": 1200,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Shona builders construct massive dry-stone granite walls in southern Africa, anchoring a wealthy gold-trading royal center."
+  },
+  {
+    "title": "Fibonacci Introduces Hindu-Arabic Numerals",
+    "year": 1202,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Italian mathematician Leonardo of Pisa publishes Liber Abaci, popularizing decimal positional notation and his namesake sequence."
+  },
+  {
+    "title": "Sack of Constantinople in Fourth Crusade",
+    "year": 1204,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Western Crusaders divert their expedition to capture and loot Byzantine Constantinople, fatally weakening the eastern empire."
+  },
+  {
+    "title": "Genghis Khan Unites the Mongol Tribes",
+    "year": 1206,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Temüjin assumes the title Genghis Khan and launches conquests that forge the largest contiguous land empire."
+  },
+  {
+    "title": "Al-Jazari Designs Crankshafts and Automata",
+    "year": 1206,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Anatolian engineer al-Jazari illustrates programmable water clocks, camshafts, and crank-connecting-rod mechanisms in his mechanical treatise."
+  },
+  {
+    "title": "Founding of the Delhi Sultanate",
+    "year": 1206,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Qutb al-Din Aibak establishes Turkic-Afghan rule in Delhi, uniting much of northern India under Islamic governance."
+  },
+  {
+    "title": "Signing of the Magna Carta",
+    "year": 1215,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "English barons compel King John to seal a charter limiting royal taxation and affirming legal due process."
+  },
+  {
+    "title": "Rock-Hewn Churches of Lalibela",
+    "year": 1220,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Ethiopian Christian artisans carve eleven intricate monolithic churches straight downward out of solid volcanic bedrock."
+  },
+  {
+    "title": "Explosive Bombs and Rockets at Kaifeng",
+    "year": 1232,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Jin defenders deploy iron-cased thunder-crash bombs and solid-fuel fire arrows against besieging Mongol armies in China."
+  },
+  {
+    "title": "Metal Movable Type Cast in Korea",
+    "year": 1234,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Korean artisans under the Goryeo Dynasty cast durable bronze type characters to print official state texts."
+  },
+  {
+    "title": "Sundiata Keita Founds the Mali Empire",
+    "year": 1235,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Warrior-king Sundiata defeats the Sosso at Kirina, creating a prosperous West African empire built on gold."
+  },
+  {
+    "title": "Mongol Siege and Fall of Baghdad",
+    "year": 1258,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Hulagu Khan's armies sack Baghdad, ending the Abbasid Caliphate and destroying priceless libraries and irrigation canals."
+  },
+  {
+    "title": "Petrus Peregrinus Studies Magnetic Poles",
+    "year": 1269,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "French scholar Pierre de Maricourt conducts systematic experiments on spherical lodestones, identifying opposing north and south poles."
+  },
+  {
+    "title": "Marco Polo Departs for Asia",
+    "year": 1271,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Venetian merchant Marco Polo journeys along overland trade routes to China, documenting Asian wealth for curious Europeans."
+  },
+  {
+    "title": "Tripwire Land Mines Deployed in China",
+    "year": 1277,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Song military engineers bury gunpowder-filled ceramic shells triggered by mechanical cords against advancing Mongol cavalry."
+  },
+  {
+    "title": "Kublai Khan Founds the Yuan Dynasty",
+    "year": 1279,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Mongol forces defeat the Southern Song, uniting all of China under Kublai Khan's imperial rule."
+  },
+  {
+    "title": "Spinning Wheel Spreads Through Europe",
+    "year": 1280,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Hand-driven spinning wheels replace slow drop spindles, dramatically speeding up wool and linen yarn production."
+  },
+  {
+    "title": "Kamikaze Typhoons Repel Mongol Fleet",
+    "year": 1281,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Fierce summer storms shatter Kublai Khan's massive invasion armada off Kyushu, preserving Japan's political independence."
+  },
+  {
+    "title": "Weight-Driven Mechanical Clock Installed",
+    "year": 1283,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English craftsmen at Dunstable Priory install a verge-and-foliot mechanical clock driven steadily by falling iron weights."
+  },
+  {
+    "title": "Eyeglasses Invented in Northern Italy",
+    "year": 1286,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Tuscan glassmakers grind convex quartz and glass lenses into riveted frames to help scholars read fine text."
+  },
+  {
+    "title": "Osman I Founds the Ottoman Empire",
+    "year": 1299,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Turkish leader Osman carves out an Anatolian principality that grows into a formidable transcontinental Islamic empire."
+  },
+  {
+    "title": "Mondino Restores Human Anatomical Dissection",
+    "year": 1315,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Bolognese physician Mondino de Luzzi performs public dissections and writes a manual reviving empirical anatomy in Europe."
+  },
+  {
+    "title": "Dante Completes The Divine Comedy",
+    "year": 1320,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Italian poet Dante Alighieri finishes his vernacular epic charting a soul's journey through Hell, Purgatory, and Paradise."
+  },
+  {
+    "title": "Mansa Musa's Pilgrimage to Mecca",
+    "year": 1324,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Mali's wealthy emperor crosses the Sahara with vast caravans of gold, astonishing Cairo and Mediterranean markets."
+  },
+  {
+    "title": "Aztecs Found Tenochtitlan",
+    "year": 1325,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Mexica migrants establish their island capital on Lake Texcoco, transforming marshlands into a grand engineered metropolis."
+  },
+  {
+    "title": "Ibn Battuta Begins Global Travels",
+    "year": 1325,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Moroccan jurist Ibn Battuta sets off on an epic journey spanning Africa, Eurasia, India, and China."
+  },
+  {
+    "title": "Earliest Depiction of European Cannon",
+    "year": 1326,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "An illuminated English manuscript portrays a bronze vase-shaped cannon firing heavy iron bolts using gunpowder propellant."
+  },
+  {
+    "title": "Public Striking Clock Installed in Milan",
+    "year": 1335,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Milanese authorities mount an automated tower clock that chimes every equal hour, transforming urban civic timekeeping."
+  },
+  {
+    "title": "Outbreak of the Hundred Years' War",
+    "year": 1337,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Dynastic rivalry between England and France ignites a generational conflict that reshapes medieval warfare and statehood."
+  },
+  {
+    "title": "Black Death Strikes Europe",
+    "year": 1347,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "Bubonic plague arrives via Mediterranean trade ships, killing roughly a third to half of Europe's population."
+  },
+  {
+    "title": "Founding of the Ming Dynasty",
+    "year": 1368,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Rebel leader Zhu Yuanzhang expels Mongol Yuan rulers and restores native Han Chinese imperial governance."
+  },
+  {
+    "title": "Maritime Quarantine Enforced in Ragusa",
+    "year": 1377,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Port authorities in Adriatic Ragusa isolate arriving merchant crews for thirty days to halt incoming plague outbreaks."
+  },
+  {
+    "title": "Yi Seong-gye Founds Joseon Dynasty",
+    "year": 1392,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "General Yi establishes Korea's longest-lasting royal dynasty, making Neo-Confucianism the guiding ideology of state governance."
+  },
+  {
+    "title": "Zheng He Launches Treasure Fleet Voyages",
+    "year": 1405,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Ming admiral Zheng He commands colossal wooden junks across the Indian Ocean to display Chinese maritime power."
+  },
+  {
+    "title": "Linear Perspective Demonstrated by Brunelleschi",
+    "year": 1415,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Florentine architect Filippo Brunelleschi uses mirrors and geometry to paint urban buildings with convincing three-dimensional depth."
+  },
+  {
+    "title": "Forbidden City Completed in Beijing",
+    "year": 1420,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Ming Emperor Yongle opens his vast walled imperial palace complex at the ceremonial heart of Beijing."
+  },
+  {
+    "title": "Carpenter's Brace-and-Bit Drill Adopted",
+    "year": 1420,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "European woodworkers adopt U-shaped rotary crank drills that bore deep, accurate holes into heavy ship timbers."
+  },
+  {
+    "title": "Joan of Arc Lifts Siege of Orléans",
+    "year": 1429,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Teenage peasant visionary Joan of Arc rallies French troops to break the English siege of Orléans."
+  },
+  {
+    "title": "Brunelleschi Completes Florence Cathedral Dome",
+    "year": 1436,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Ingenious herringbone brickwork lets Filippo Brunelleschi raise the world's largest masonry dome without temporary wooden scaffolding."
+  },
+  {
+    "title": "Pachacuti Launches Inca Expansion",
+    "year": 1438,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Inca ruler Pachacuti transforms Cusco into an imperial capital and constructs highways spanning the rugged Andes."
+  },
+  {
+    "title": "Caravel Ship Developed in Portugal",
+    "year": 1440,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Portuguese shipwrights combine square and triangular lateen sails on agile hulls capable of tacking against headwinds."
+  },
+  {
+    "title": "Hangul Phonetic Alphabet Promulgated",
+    "year": 1446,
+    "type": "invention",
+    "category": "Culture & Arts",
+    "summary": "Korean scholars under King Sejong publish a logical phonetic script so ordinary citizens can easily learn reading."
+  },
+  {
+    "title": "Gutenberg Invents Movable-Type Printing Press",
+    "year": 1450,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Johannes Gutenberg combines cast metal alloys, oil-based ink, and a screw press to mass-produce books rapidly."
+  },
+  {
+    "title": "Ottoman Conquest of Constantinople",
+    "year": 1453,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Sultan Mehmed II breaches Constantinople's ancient walls with massive cannons, ending the long-lived Byzantine Empire."
+  },
+  {
+    "title": "Sonni Ali Expands the Songhai Empire",
+    "year": 1464,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Warrior-king Sonni Ali captures Timbuktu and Gao, turning Songhai into West Africa's largest precolonial empire."
+  },
+  {
+    "title": "Matchlock Arquebus Standardized in Europe",
+    "year": 1475,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Gunsmiths mount smoldering matches on pivoted serpentine levers, letting soldiers aim shoulder-fired guns with both hands."
+  },
+  {
+    "title": "Bartolomeu Dias Rounds Cape of Good Hope",
+    "year": 1488,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Portuguese navigator Bartolomeu Dias sails past Africa's southern tip, proving an ocean route to Asia exists."
+  },
+  {
+    "title": "Columbus Reaches the Americas",
+    "year": 1492,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Sailing west for Spain, Christopher Columbus lands in the Caribbean, initiating sustained Afro-Eurasian and American contact."
+  },
+  {
+    "title": "Fall of Granada Ends the Reconquista",
+    "year": 1492,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Spanish monarchs capture the last Muslim emirate in Iberia and order the expulsion of Spanish Jews."
+  },
+  {
+    "title": "Double-Entry Bookkeeping Published by Pacioli",
+    "year": 1494,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Franciscan friar Luca Pacioli prints the first textbook detailing Venetian debit-and-credit accounting used in modern commerce."
+  },
+  {
+    "title": "Treaty of Tordesillas",
+    "year": 1494,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Spain and Portugal divide newly charted non-European lands along an Atlantic meridian brokered by Pope Alexander VI."
+  },
+  {
+    "title": "Vasco da Gama Reaches India by Sea",
+    "year": 1498,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Portuguese explorer Vasco da Gama sails around Africa to Calicut, opening direct European spice trade with India."
+  },
+  {
+    "title": "Shah Ismail Founds the Safavid Empire",
+    "year": 1501,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Ismail I unifies Persia and establishes Twelver Shia Islam as the official state religion of Iran."
+  },
+  {
+    "title": "Leonardo da Vinci Paints the Mona Lisa",
+    "year": 1503,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Renaissance master Leonardo da Vinci begins his enigmatic Florentine portrait using delicate smoky sfumato shading techniques."
+  },
+  {
+    "title": "Portable Mainspring Pocket Watch Crafted",
+    "year": 1505,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nuremberg locksmith Peter Henlein crafts compact coiled-spring timepieces capable of running without hanging iron weights."
+  },
+  {
+    "title": "Wheel-Lock Firearm Mechanism Invented",
+    "year": 1509,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "European gunsmiths replace slow matches with spinning steel wheels striking pyrite sparks to fire handheld pistols."
+  },
+  {
+    "title": "Michelangelo Completes Sistine Chapel Ceiling",
+    "year": 1512,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Michelangelo finishes towering frescoes depicting Biblical creation across the vaulted ceiling of the Vatican's Sistine Chapel."
+  },
+  {
+    "title": "Machiavelli Writes The Prince",
+    "year": 1513,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Florentine diplomat Niccolò Machiavelli analyzes pragmatic power politics in a treatise separating statecraft from traditional morality."
+  },
+  {
+    "title": "Martin Luther Posts Ninety-Five Theses",
+    "year": 1517,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "German monk Martin Luther challenges papal indulgences in Wittenberg, igniting the Protestant Reformation across Western Europe."
+  },
+  {
+    "title": "Magellan's Expedition Begins Circumnavigation",
+    "year": 1519,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Ferdinand Magellan sails from Spain seeking a western route to Asia, launching the first global circumnavigation."
+  },
+  {
+    "title": "Suleiman the Magnificent Ascends Ottoman Throne",
+    "year": 1520,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Suleiman leads the Ottoman Empire to its territorial, legal, and architectural zenith across three connected continents."
+  },
+  {
+    "title": "Fall of the Aztec Empire",
+    "year": 1521,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Hernán Cortés and indigenous allies capture Tenochtitlan, toppling the Aztec Empire amid warfare and devastating smallpox."
+  },
+  {
+    "title": "First Battle of Panipat",
+    "year": 1526,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Babur uses field artillery and matchlocks to defeat Delhi forces and establish the Mughal Empire in India."
+  },
+  {
+    "title": "Pizarro Captures Inca Emperor Atahualpa",
+    "year": 1532,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Spanish conquistadors ambush Atahualpa at Cajamarca, triggering the rapid collapse of the vast Andean Inca Empire."
+  },
+  {
+    "title": "Tartaglia Founds Mathematical Ballistics",
+    "year": 1537,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Italian mathematician Niccolò Tartaglia applies geometry to cannon trajectories, founding the scientific study of projectile motion."
+  },
+  {
+    "title": "Copernicus Publishes Heliocentric Model",
+    "year": 1543,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Astronomer Nicolaus Copernicus places the Sun rather than Earth at the center of known planetary orbits."
+  },
+  {
+    "title": "Vesalius Publishes Modern Human Anatomy",
+    "year": 1543,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Flemish physician Andreas Vesalius overturns ancient Galenic errors through detailed, illustrated dissections of human cadavers."
+  },
+  {
+    "title": "Cardano Solves Cubic Equations",
+    "year": 1545,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Gerolamo Cardano publishes Ars Magna, unveiling algebraic solutions to higher-degree equations that spark imaginary-number mathematics."
+  },
+  {
+    "title": "Paré Publishes Gentle Battlefield Surgery",
+    "year": 1545,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "French surgeon Ambroise Paré replaces boiling oil cauterization with soothing salves and silk artery ligatures."
+  },
+  {
+    "title": "Council of Trent Opens",
+    "year": 1545,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Catholic leaders convene to clarify core doctrine, reform clerical abuses, and spearhead the Counter-Reformation."
+  },
+  {
+    "title": "Akbar the Great Ascends Mughal Throne",
+    "year": 1556,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Emperor Akbar expands Mughal rule across India while championing administrative efficiency, patronage, and religious tolerance."
+  },
+  {
+    "title": "Elizabeth I Becomes Queen of England",
+    "year": 1558,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Queen Elizabeth initiates an enduring era of English maritime expansion, Protestant settlement, and dramatic literary flourishing."
+  },
+  {
+    "title": "Graphite Pencil Invented in England",
+    "year": 1564,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Craftsmen encase pure solid Borrowdale graphite rods in wooden sleeves, creating clean dry-writing pencils without ink."
+  },
+  {
+    "title": "Mercator Projection Map Published",
+    "year": 1569,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Flemish cartographer Gerardus Mercator devises a cylindrical map projection preserving true compass bearings for ocean navigators."
+  },
+  {
+    "title": "Battle of Lepanto",
+    "year": 1571,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "A Christian Holy League fleet defeats the Ottoman navy in the last major battle of oared galleys."
+  },
+  {
+    "title": "Tycho Brahe Observes a Supernova",
+    "year": 1572,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Danish astronomer Tycho Brahe proves a bright new star lies beyond the Moon, shattering Aristotle's unchanging heavens."
+  },
+  {
+    "title": "Battle of Nagashino",
+    "year": 1575,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Oda Nobunaga deploys rotating volleys of matchlock gunners behind wooden palisades to crush charging Takeda cavalry."
+  },
+  {
+    "title": "Gregorian Calendar Reform Introduced",
+    "year": 1582,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Pope Gregory XIII adopts a leap-year calculation correcting seasonal astronomical drift in the ancient Julian calendar."
+  },
+  {
+    "title": "Stevin Standardizes Decimal Fractions",
+    "year": 1585,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Flemish mathematician Simon Stevin publishes De Thiende, promoting practical decimal notation for everyday commerce and engineering."
+  },
+  {
+    "title": "Defeat of the Spanish Armada",
+    "year": 1588,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "English warships and fierce Atlantic storms scatter Philip II's grand invasion fleet in the English Channel."
+  },
+  {
+    "title": "Stocking Frame Knitting Machine Invented",
+    "year": 1589,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English clergyman William Lee builds a foot-treadle mechanical loom that knits stockings far faster than hand needles."
+  },
+  {
+    "title": "Compound Microscope Developed in Holland",
+    "year": 1590,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Dutch spectacle makers Zacharias and Hans Janssen align dual glass lenses inside sliding tubes to magnify specimens."
+  },
+  {
+    "title": "Armored Turtle Ships Deployed in Korea",
+    "year": 1592,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Korean admiral Yi Sun-sin deploys iron-spiked covered warships to shatter invading Japanese naval supply fleets."
+  },
+  {
+    "title": "Valve Flush Toilet Invented",
+    "year": 1596,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English courtier John Harington builds a valve-flushed water closet fed by an elevated cistern at Richmond Palace."
+  },
+  {
+    "title": "Edict of Nantes Issued",
+    "year": 1598,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "King Henry IV grants legal toleration to French Protestants, ending prolonged bloody Wars of Religion."
+  },
+  {
+    "title": "English East India Company Chartered",
+    "year": 1600,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Queen Elizabeth I grants merchants a royal monopoly on English maritime trade across the Indian Ocean."
+  },
+  {
+    "title": "Dutch East India Company Founded",
+    "year": 1602,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The Netherlands creates the world's first publicly traded multinational corporation to dominate Asian spice trade routes."
+  },
+  {
+    "title": "Tokugawa Shogunate Established in Japan",
+    "year": 1603,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Tokugawa Ieyasu unifies Japan after Sekigahara, ushering in long-lasting domestic peace and strict maritime isolation."
+  },
+  {
+    "title": "Cervantes Publishes Don Quixote",
+    "year": 1605,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Miguel de Cervantes releases the satirical adventures of a deluded knight, shaping the modern European novel."
+  },
+  {
+    "title": "First Printed Weekly Newspaper Published",
+    "year": 1605,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Johann Carolus prints weekly current-affairs bulletins in Strasbourg, launching regular commercial journalism for public subscribers."
+  },
+  {
+    "title": "Willem Janszoon Lands in Australia",
+    "year": 1606,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Dutch navigator Willem Janszoon charts Cape York Peninsula, making the first authenticated European landfall in Australia."
+  },
+  {
+    "title": "Founding of Jamestown",
+    "year": 1607,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "English colonists establish Jamestown in Virginia, becoming the first permanent English settlement in North America."
+  },
+  {
+    "title": "Refracting Telescope Patented",
+    "year": 1608,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Dutch lensmaker Hans Lippershey seeks a patent on a handheld spyglass magnifying distant objects threefold."
+  },
+  {
+    "title": "Kepler Publishes Laws of Planetary Motion",
+    "year": 1609,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Johannes Kepler proves planets travel in elliptical orbits around the Sun rather than perfect classical circles."
+  },
+  {
+    "title": "Galileo Discovers Jupiter's Largest Moons",
+    "year": 1610,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Aiming an improved telescope skyward, Galileo spots four moons orbiting Jupiter, directly refuting geocentric cosmology."
+  },
+  {
+    "title": "Santorio Introduces Clinical Thermometer",
+    "year": 1612,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Italian physician Santorio Santorio adds a graduated numerical scale to air thermoscopes to measure human fever temperatures."
+  },
+  {
+    "title": "John Napier Invents Logarithms",
+    "year": 1614,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Scottish mathematician John Napier publishes logarithmic tables that convert laborious multi-digit multiplications into simple additions."
+  },
+  {
+    "title": "Napier's Bones Calculating Rods Invented",
+    "year": 1617,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Napier devises numbered ivory rods allowing scholars and merchants to multiply and divide rapidly by hand."
+  },
+  {
+    "title": "Outbreak of the Thirty Years' War",
+    "year": 1618,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Religious and dynastic strife in Bohemia ignites a devastating pan-European war across Central Europe."
+  },
+  {
+    "title": "First Enslaved Africans Brought to Virginia",
+    "year": 1619,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "English privateers land captive Africans at Point Comfort, marking a grim milestone in North American chattel slavery."
+  },
+  {
+    "title": "Mayflower Pilgrims Land at Plymouth",
+    "year": 1620,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "English separatists cross the Atlantic and sign the Mayflower Compact to govern their new Massachusetts colony."
+  },
+  {
+    "title": "Cornelis Drebbel Tests Navigable Submarine",
+    "year": 1620,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Dutch inventor Cornelis Drebbel rows a greased leather-covered wooden submersible beneath the River Thames for hours."
+  },
+  {
+    "title": "William Oughtred Invents the Slide Rule",
+    "year": 1622,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English mathematician William Oughtred aligns sliding logarithmic scales side by side to perform rapid analog calculations."
+  },
+  {
+    "title": "William Harvey Explains Blood Circulation",
+    "year": 1628,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "English physician William Harvey demonstrates that the heart acts as a muscular pump circulating blood continuously."
+  },
+  {
+    "title": "Pierre Vernier Invents Vernier Scale",
+    "year": 1631,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "French mathematician Pierre Vernier introduces a sliding secondary scale to read tiny fractional measurements with high precision."
+  },
+  {
+    "title": "Descartes Publishes Analytic Geometry",
+    "year": 1637,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "René Descartes unites algebra and geometry through coordinate axes in his philosophical work Discourse on Method."
+  },
+  {
+    "title": "Galileo Publishes Laws of Falling Bodies",
+    "year": 1638,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Galileo Galilei formulates mathematical laws of uniform acceleration and parabolic motion in Two New Sciences."
+  },
+  {
+    "title": "Gascoigne Invents the Telescopic Micrometer",
+    "year": 1640,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English astronomer William Gascoigne mounts adjustable crosshairs inside a telescope eyepiece to measure planetary diameters accurately."
+  },
+  {
+    "title": "Blaise Pascal Builds the Pascaline Calculator",
+    "year": 1642,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Young French thinker Blaise Pascal builds a geared mechanical adding machine to automate his father's tax calculations."
+  },
+  {
+    "title": "Outbreak of the English Civil War",
+    "year": 1642,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Clashes between Royalists and Parliamentarians plunge England into civil war over royal prerogative and parliamentary authority."
+  },
+  {
+    "title": "Torricelli Invents the Mercury Barometer",
+    "year": 1643,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Italian physicist Evangelista Torricelli uses an inverted glass column of mercury to measure atmospheric air pressure."
+  },
+  {
+    "title": "Manchu Forces Found the Qing Dynasty",
+    "year": 1644,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Manchu armies cross the Great Wall into Beijing, establishing China's final imperial dynasty over an expansive realm."
+  },
+  {
+    "title": "Peace of Westphalia",
+    "year": 1648,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Treaties ending the Thirty Years' War establish principles of territorial state sovereignty across Central Europe."
+  },
+  {
+    "title": "Taj Mahal Mausoleum Completed in Agra",
+    "year": 1648,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Mughal Emperor Shah Jahan finishes the symmetrical white marble tomb honoring Mumtaz Mahal beside the Yamuna River."
+  },
+  {
+    "title": "Otto von Guericke Invents Vacuum Pump",
+    "year": 1650,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "German scientist Otto von Guericke builds a piston air pump and demonstrates vacuum pressure using metal hemispheres."
+  },
+  {
+    "title": "Huygens Invents the Pendulum Clock",
+    "year": 1656,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Dutch scientist Christiaan Huygens uses a swinging pendulum to regulate mechanical clocks within seconds per day."
+  },
+  {
+    "title": "Founding of the Royal Society",
+    "year": 1660,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Natural philosophers in London organize Britain's premier scientific academy to champion experimental inquiry and published peer review."
+  },
+  {
+    "title": "Boyle Discovers Gas Pressure Law",
+    "year": 1662,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Anglo-Irish chemist Robert Boyle proves gas volume shrinks inversely as pressure rises at a constant temperature."
+  },
+  {
+    "title": "Robert Hooke Publishes Micrographia",
+    "year": 1665,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Robert Hooke illustrates magnified fleas and cork tissue, coining the biological term cell for microscopic plant chambers."
+  },
+  {
+    "title": "Great Fire of London",
+    "year": 1666,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "A bakery blaze sweeps across timber-framed London, destroying medieval neighborhoods and prompting wide stone reconstruction."
+  },
+  {
+    "title": "Newton Builds the Reflecting Telescope",
+    "year": 1668,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Isaac Newton replaces glass objective lenses with a curved metal mirror, eliminating color distortion in astronomical telescopes."
+  },
+  {
+    "title": "Leibniz Designs Stepped Reckoner Calculator",
+    "year": 1673,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Gottfried Wilhelm Leibniz builds a stepped-drum mechanical calculator capable of addition, subtraction, multiplication, and division."
+  },
+  {
+    "title": "Leeuwenhoek Discovers Single-Celled Microbes",
+    "year": 1674,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Dutch draper Antonie van Leeuwenhoek uses handcrafted single-lens microscopes to observe living bacteria and protozoa in water."
+  },
+  {
+    "title": "Balance Spring Pocket Watch Developed",
+    "year": 1675,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Christiaan Huygens and Robert Hooke independently invent spiral hairsprings, enabling accurate portable timekeeping even at sea."
+  },
+  {
+    "title": "Ole Rømer Measures Speed of Light",
+    "year": 1676,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Danish astronomer Ole Rømer times eclipses of Jupiter's moon Io to prove light travels at finite speed."
+  },
+  {
+    "title": "Denis Papin Invents the Steam Digester",
+    "year": 1679,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "French physicist Denis Papin builds a pressurized cooking vessel with a safety valve, pioneering high-pressure steam engineering."
+  },
+  {
+    "title": "Battle of Vienna Breaks Ottoman Advance",
+    "year": 1683,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Polish king Jan Sobieski leads a massive allied cavalry charge lifting the Ottoman siege of Vienna."
+  },
+  {
+    "title": "Leibniz Publishes Differential Calculus",
+    "year": 1684,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Gottfried Wilhelm Leibniz introduces modern calculus notation, publishing rules for derivatives independently of Isaac Newton."
+  },
+  {
+    "title": "Newton Publishes Principia Mathematica",
+    "year": 1687,
+    "type": "invention",
+    "category": "Science & Math",
+    "summary": "Isaac Newton formulates universal gravitation and three laws of motion, unifying earthly and celestial physics mathematically."
+  },
+  {
+    "title": "The Glorious Revolution in England",
+    "year": 1688,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Parliament invites William and Mary to take the throne peacefully, cementing constitutional monarchy and a Bill of Rights."
+  },
+  {
+    "title": "Thomas Savery Patents Steam Water Pump",
+    "year": 1698,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English engineer Thomas Savery patents an atmospheric steam-driven pump designed to drain flooded coal and tin mines."
+  },
+  {
+    "title": "Treaty of Karlowitz Reshapes Central Europe",
+    "year": 1699,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The Ottoman Empire cedes Hungary and Transylvania to Habsburg Austria, marking a decisive shift in European power."
+  },
+  {
+    "title": "Amontons Invents Constant-Volume Gas Thermometer",
+    "year": 1699,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "French physicist Guillaume Amontons builds an air thermometer linking gas pressure directly to temperature changes."
+  }
+]

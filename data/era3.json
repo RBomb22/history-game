@@ -1,0 +1,1507 @@
+[
+  {
+    "title": "The Piano",
+    "year": 1700,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Bartolomeo Cristofori built an innovative keyboard instrument whose hammers struck strings with varying loudness depending on finger pressure."
+  },
+  {
+    "title": "Great Northern War Begins",
+    "year": 1700,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "A coalition led by Russia challenged Swedish supremacy across northern and eastern Europe in a decades-long conflict."
+  },
+  {
+    "title": "Mechanical Seed Drill",
+    "year": 1701,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Jethro Tull designed a horse-drawn machine that planted seeds in neat, uniform rows and dramatically boosted crop yields."
+  },
+  {
+    "title": "War of the Spanish Succession Begins",
+    "year": 1701,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "European powers clashed over whether a French Bourbon prince could inherit the vast Spanish Empire and upset continental balance."
+  },
+  {
+    "title": "Founding of Saint Petersburg",
+    "year": 1703,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Tsar Peter the Great established a grand European-style capital city along the Neva River marshlands as Russia's western port."
+  },
+  {
+    "title": "Newton Publishes Opticks",
+    "year": 1704,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Isaac Newton demonstrated through prism experiments that white sunlight is composed of a spectrum of distinct colored rays."
+  },
+  {
+    "title": "Act of Union Forms Great Britain",
+    "year": 1707,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The parliaments of England and Scotland formally merged into a single United Kingdom sharing one monarch and legislature."
+  },
+  {
+    "title": "Newcomen Atmospheric Steam Engine",
+    "year": 1712,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Thomas Newcomen erected the first practical coal-fired steam engine to pump floodwater out of deep British mines."
+  },
+  {
+    "title": "Mercury Thermometer",
+    "year": 1714,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Daniel Gabriel Fahrenheit created a precise glass thermometer filled with mercury and paired it with a standardized temperature scale."
+  },
+  {
+    "title": "South Sea Bubble Collapse",
+    "year": 1720,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Frenzied speculation in South Sea Company shares ended in a catastrophic stock market crash that ruined British investors."
+  },
+  {
+    "title": "Brandenburg Concertos Completed",
+    "year": 1721,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Johann Sebastian Bach presented six richly scored instrumental concertos that became pinnacles of Baroque orchestral music."
+  },
+  {
+    "title": "Gulliver's Travels Published",
+    "year": 1726,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Jonathan Swift's biting satirical novel used fantastic voyages among giants and tiny people to mock human politics and folly."
+  },
+  {
+    "title": "Reflecting Octant",
+    "year": 1731,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Hadley introduced a handheld mirror instrument allowing sailors to measure the sun's altitude accurately for ocean navigation."
+  },
+  {
+    "title": "Flying Shuttle",
+    "year": 1733,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Kay patented a wheeled shuttle mechanism that let one weaver quickly produce wide cloth and sparked textile mechanization."
+  },
+  {
+    "title": "Systema Naturae Published",
+    "year": 1735,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Carl Linnaeus laid the foundations of modern biological taxonomy by organizing plants, animals, and minerals into hierarchical classes."
+  },
+  {
+    "title": "Königsberg Bridges Problem Solved",
+    "year": 1736,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Leonhard Euler proved no walk could cross seven bridges once each, founding graph theory and modern topology."
+  },
+  {
+    "title": "Nader Shah Sacks Delhi",
+    "year": 1739,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Persian ruler Nader Shah defeated Mughal forces at Karnal and plundered Delhi, carrying off the famous Peacock Throne."
+  },
+  {
+    "title": "Handel's Messiah Premieres",
+    "year": 1742,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Crowds packed a Dublin music hall for the first performance of Handel's soaring sacred oratorio featuring the Hallelujah chorus."
+  },
+  {
+    "title": "Leyden Jar Capacitor",
+    "year": 1745,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Early electrical researchers independently created a foil-lined glass jar capable of storing and discharging static electricity."
+  },
+  {
+    "title": "Diderot's Encyclopédie Begins Publication",
+    "year": 1751,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Denis Diderot and Jean le Rond d'Alembert launched a monumental Enlightenment reference work championing reason, science, and craft."
+  },
+  {
+    "title": "Lightning Rod",
+    "year": 1752,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Benjamin Franklin demonstrated that pointed iron rods mounted atop buildings safely channel destructive lightning strikes into the ground."
+  },
+  {
+    "title": "Seven Years' War Begins",
+    "year": 1756,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Rivalries between Britain, France, Prussia, and Austria erupted into a global struggle fought across Europe, North America, and India."
+  },
+  {
+    "title": "Battle of Plassey",
+    "year": 1757,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Robert Clive's forces defeated the Nawab of Bengal, securing British East India Company dominance over eastern India."
+  },
+  {
+    "title": "Achromatic Telescope Lens",
+    "year": 1758,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Dollond patented a compound glass lens that eliminated color fringes and produced much sharper astronomical telescope images."
+  },
+  {
+    "title": "Nautical Sextant",
+    "year": 1759,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Bird constructed an expanded sixty-degree brass arc instrument that gave navigators reliable celestial angles across wide oceans."
+  },
+  {
+    "title": "British Museum Opens to the Public",
+    "year": 1759,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "London's Montagu House welcomed visitors free of charge to inspect antiquities, manuscripts, and natural specimens collected worldwide."
+  },
+  {
+    "title": "Voltaire Publishes Candide",
+    "year": 1759,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "French philosopher Voltaire satirized blind optimism in a brisk novella recounting a young traveler's absurd misfortunes."
+  },
+  {
+    "title": "The Social Contract Published",
+    "year": 1762,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Jean-Jacques Rousseau argued that legitimate political authority rests upon the collective general will of free citizens rather than kings."
+  },
+  {
+    "title": "Spinning Jenny",
+    "year": 1764,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "James Hargreaves built a hand-powered frame that spun eight threads simultaneously, transforming cottage yarn production forever."
+  },
+  {
+    "title": "Artificially Carbonated Water",
+    "year": 1767,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Joseph Priestley infused ordinary water with fixed air gas above fermenting vats to invent sparkling soda water."
+  },
+  {
+    "title": "Water Frame Spinning Machine",
+    "year": 1769,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Richard Arkwright patented waterwheel-driven rollers that spun strong cotton thread and ushered in the modern factory system."
+  },
+  {
+    "title": "Watt Separate Condenser Steam Engine",
+    "year": 1769,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "James Watt patented an external cooling chamber that slashed fuel waste and turned steam power into an industrial workhorse."
+  },
+  {
+    "title": "Cugnot Steam Carriage",
+    "year": 1769,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "French engineer Nicolas-Joseph Cugnot built a three-wheeled steam artillery tractor, creating the world's first self-propelled road vehicle."
+  },
+  {
+    "title": "Captain Cook Reaches Eastern Australia",
+    "year": 1770,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "James Cook landed at Botany Bay and claimed Australia's eastern seaboard for the British Crown during his Pacific voyage."
+  },
+  {
+    "title": "Boston Tea Party",
+    "year": 1773,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "American colonists disguised as Mohawk warriors dumped chests of taxed British tea into Boston Harbor to protest parliamentary rule."
+  },
+  {
+    "title": "Discovery of Oxygen Gas",
+    "year": 1774,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Joseph Priestley focused sunlight onto mercuric oxide and isolated a pure gas that made candles burn brilliantly."
+  },
+  {
+    "title": "S-Trap Flushing Toilet",
+    "year": 1775,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Alexander Cumming patented a bent water-seal drainpipe that kept foul sewer odors out of indoor flush closets."
+  },
+  {
+    "title": "Turtle Combat Submarine",
+    "year": 1775,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "David Bushnell constructed an egg-shaped, hand-cranked wooden submersible designed to attach explosives beneath enemy warship hulls."
+  },
+  {
+    "title": "Battles of Lexington and Concord",
+    "year": 1775,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Colonial minutemen exchanged gunfire with British regulars in Massachusetts, igniting the armed struggle of the American Revolution."
+  },
+  {
+    "title": "American Declaration of Independence",
+    "year": 1776,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Delegates of the Thirteen Colonies proclaimed their separation from Britain and affirmed unalienable rights to life and liberty."
+  },
+  {
+    "title": "The Wealth of Nations Published",
+    "year": 1776,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Adam Smith analyzed division of labor and free markets, laying the cornerstone of classical economic thought."
+  },
+  {
+    "title": "Spinning Mule",
+    "year": 1779,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Samuel Crompton combined moving carriages and rollers to spin fine, strong cotton yarn suitable for delicate muslin fabrics."
+  },
+  {
+    "title": "Discovery of Planet Uranus",
+    "year": 1781,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "William Herschel spotted a faint moving disk through his homemade telescope, doubling the known size of the solar system."
+  },
+  {
+    "title": "Critique of Pure Reason Published",
+    "year": 1781,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Immanuel Kant reshaped modern philosophy by arguing that the human mind actively structures experience through space and time."
+  },
+  {
+    "title": "Montgolfier Hot Air Balloon",
+    "year": 1783,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Joseph-Michel and Jacques-Étienne Montgolfier launched passengers over Paris in a linen-and-paper balloon lifted by heated air."
+  },
+  {
+    "title": "Hydrogen Gas Balloon",
+    "year": 1783,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Jacques Charles and the Robert brothers ascended over France inside a silk envelope inflated with buoyant hydrogen gas."
+  },
+  {
+    "title": "Bifocal Spectacles",
+    "year": 1784,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Benjamin Franklin split two lens prescriptions inside a single eyeglass frame so wearers could read and see distances effortlessly."
+  },
+  {
+    "title": "Mechanized Power Loom",
+    "year": 1785,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Edmund Cartwright patented a water-powered weaving machine that automated cloth making and accelerated industrial textile mills."
+  },
+  {
+    "title": "Mechanical Threshing Machine",
+    "year": 1786,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Scottish engineer Andrew Meikle built a rotating drum beater that separated grain from husks far faster than hand flails."
+  },
+  {
+    "title": "United States Constitution Signed",
+    "year": 1787,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Delegates in Philadelphia drafted a federal charter establishing separated legislative, executive, and judicial branches of national government."
+  },
+  {
+    "title": "Lavoisier Publishes Modern Chemistry Treatise",
+    "year": 1789,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Antoine Lavoisier defined conservation of mass and listed chemical elements, overturning ancient alchemy with quantitative science."
+  },
+  {
+    "title": "Storming of the Bastille",
+    "year": 1789,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Armed Parisian citizens overwhelmed the royal fortress-prison in a decisive flashpoint that ignited the French Revolution."
+  },
+  {
+    "title": "Brandenburg Gate Completed",
+    "year": 1791,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Carl Gotthard Langhans finished Berlin's neoclassical sandstone triumphal arch inspired by the gateway of Athens's Acropolis."
+  },
+  {
+    "title": "Haitian Revolution Begins",
+    "year": 1791,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Enslaved Africans in French Saint-Domingue rose up in an organized revolt that ultimately forged an independent Black republic."
+  },
+  {
+    "title": "The Magic Flute Premieres",
+    "year": 1791,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Wolfgang Amadeus Mozart conducted his final German opera in Vienna, blending fairy-tale comedy with soaring Enlightenment ideals."
+  },
+  {
+    "title": "The Guillotine",
+    "year": 1792,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "France adopted a weighted falling-blade execution frame intended to standardize capital punishment rapidly across all social ranks."
+  },
+  {
+    "title": "Optical Semaphore Telegraph",
+    "year": 1792,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Claude Chappe built hilltop towers with pivoting wooden arms that relayed coded military dispatches across France within hours."
+  },
+  {
+    "title": "Vindication of the Rights of Woman",
+    "year": 1792,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Mary Wollstonecraft challenged prevailing norms by demanding equal education and rational moral standing for women."
+  },
+  {
+    "title": "Cotton Gin",
+    "year": 1793,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Eli Whitney devised a spiked drum machine that combed seeds from short-staple cotton fibers at unprecedented speed."
+  },
+  {
+    "title": "Execution of King Louis XVI",
+    "year": 1793,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Revolutionary France tried and executed its deposed monarch for treason, shocking European royal courts into coalition warfare."
+  },
+  {
+    "title": "Smallpox Vaccine",
+    "year": 1796,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Edward Jenner demonstrated that inoculating patients with mild cowpox conferred safe immunity against deadly smallpox epidemics."
+  },
+  {
+    "title": "Lithographic Printing",
+    "year": 1796,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Alois Senefelder discovered how to print detailed images and music sheets using oil-and-water repulsion on smooth limestone."
+  },
+  {
+    "title": "Discovery of the Rosetta Stone",
+    "year": 1799,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "French soldiers fortifying Rashid unearthed an ancient trilingual decree that later unlocked Egyptian hieroglyphic writing."
+  },
+  {
+    "title": "Napoleon Seizes Power in France",
+    "year": 1799,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "General Napoleon Bonaparte overthrew the French Directory in a bloodless coup and installed himself as First Consul."
+  },
+  {
+    "title": "Voltaic Pile Electric Battery",
+    "year": 1800,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Alessandro Volta stacked alternating zinc and copper discs separated by brine-soaked cloth to supply steady electric current."
+  },
+  {
+    "title": "White House Completed for Residency",
+    "year": 1800,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "President John Adams moved into the newly built sandstone executive mansion designed by Irish-born architect James Hoban."
+  },
+  {
+    "title": "Gauss Publishes Disquisitiones Arithmeticae",
+    "year": 1801,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Carl Friedrich Gauss unified modern number theory in a masterwork introducing modular arithmetic notation and congruence proofs."
+  },
+  {
+    "title": "The Louisiana Purchase",
+    "year": 1803,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "France sold vast territory stretching from New Orleans to the Rockies, doubling the geographic area of the United States."
+  },
+  {
+    "title": "Jacquard Punched-Card Loom",
+    "year": 1804,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Joseph Marie Jacquard automated intricate silk brocade weaving with chained paper punch cards that inspired early computing."
+  },
+  {
+    "title": "Trevithick Steam Railway Locomotive",
+    "year": 1804,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Richard Trevithick ran a high-pressure steam locomotive along iron tramway rails in Wales, hauling heavy iron and passengers."
+  },
+  {
+    "title": "Lewis and Clark Expedition Sets Out",
+    "year": 1804,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Meriwether Lewis and William Clark led the Corps of Discovery up the Missouri River toward the Pacific Northwest."
+  },
+  {
+    "title": "Battle of Trafalgar",
+    "year": 1805,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Admiral Horatio Nelson shattered the combined Franco-Spanish fleet off Spain, securing unchallenged British naval mastery."
+  },
+  {
+    "title": "Dissolution of the Holy Roman Empire",
+    "year": 1806,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Emperor Francis II abdicated his imperial crown under Napoleonic pressure, ending a Central European realm lasting nearly a millennium."
+  },
+  {
+    "title": "Clermont Commercial Steamboat",
+    "year": 1807,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Robert Fulton's paddle-wheel vessel steamed steadily up the Hudson River from New York to Albany, proving commercial water transit."
+  },
+  {
+    "title": "Britain Abolishes the Slave Trade",
+    "year": 1807,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Parliament outlawed the buying and transporting of enslaved Africans across British ships and colonies after decades of campaigning."
+  },
+  {
+    "title": "Sealed Tin Food Canning",
+    "year": 1810,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Peter Durand patented soldered tin-plated iron canisters based on Nicolas Appert's heat sterilization method for preserving food."
+  },
+  {
+    "title": "Mexican War of Independence Begins",
+    "year": 1810,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Priest Miguel Hidalgo delivered the Cry of Dolores, rallying peasants and townsfolk against Spanish colonial rule."
+  },
+  {
+    "title": "Napoleon Invades Russia",
+    "year": 1812,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "The French Grande Armée marched deep into Russian territory only to suffer catastrophic losses during a brutal winter retreat."
+  },
+  {
+    "title": "Pride and Prejudice Published",
+    "year": 1813,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Jane Austen published her witty comedy of manners examining marriage, class prejudice, and personal growth in rural England."
+  },
+  {
+    "title": "Congress of Vienna Opens",
+    "year": 1814,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "European diplomats gathered in Austria to redraw national boundaries and restore conservative monarchies after Napoleon's defeat."
+  },
+  {
+    "title": "Davy Miner's Safety Lamp",
+    "year": 1815,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Humphry Davy enclosed a lamp flame inside fine wire mesh to prevent lethal firedamp gas explosions underground."
+  },
+  {
+    "title": "Battle of Waterloo",
+    "year": 1815,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Allied forces under Wellington and Blücher defeated Napoleon decisively in Belgium, ending French imperial ambitions permanently."
+  },
+  {
+    "title": "Acoustic Stethoscope",
+    "year": 1816,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "French physician René Laennec fashioned a hollow wooden tube to listen clearly to patients' heartbeats and lung sounds."
+  },
+  {
+    "title": "Draisine Two-Wheeled Bicycle",
+    "year": 1817,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Karl Drais invented a steerable two-wheeled wooden running machine propelled by the rider's feet, pioneering modern bicycles."
+  },
+  {
+    "title": "Mary Shelley Publishes Frankenstein",
+    "year": 1818,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "A young author crafted a haunting gothic tale of scientific hubris and an artificial creature longing for companionship."
+  },
+  {
+    "title": "First Sighting of Antarctica",
+    "year": 1820,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "A Russian naval expedition led by Fabian Gottlieb von Bellingshausen observed the icy continental shelf of Antarctica."
+  },
+  {
+    "title": "Greek War of Independence Begins",
+    "year": 1821,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Greek revolutionaries launched an armed uprising across the Peloponnese to win sovereign statehood from Ottoman rule."
+  },
+  {
+    "title": "Decipherment of Egyptian Hieroglyphs",
+    "year": 1822,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Jean-François Champollion cracked the phonetic and symbolic code of ancient Egyptian inscriptions using the Rosetta Stone."
+  },
+  {
+    "title": "Monroe Doctrine Announced",
+    "year": 1823,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "President James Monroe warned European powers against further colonization or political interference anywhere in the Americas."
+  },
+  {
+    "title": "Portland Cement",
+    "year": 1824,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Bricklayer Joseph Aspdin patented a calcined limestone and clay binder that hardened into durable stone-like modern concrete."
+  },
+  {
+    "title": "Beethoven's Ninth Symphony Premieres",
+    "year": 1824,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "A profoundly deaf Beethoven stood beside the podium as vocal soloists and chorus sang his triumphant Ode to Joy."
+  },
+  {
+    "title": "Practical Electromagnet",
+    "year": 1825,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "William Sturgeon wrapped bare copper wire around varnished iron to lift weights twenty times heavier than the magnet itself."
+  },
+  {
+    "title": "Erie Canal Opens",
+    "year": 1825,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "An engineering marvel of locks and aqueducts linked the Great Lakes to the Hudson River, transforming New York commerce."
+  },
+  {
+    "title": "Chemical Friction Match",
+    "year": 1826,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "English chemist John Walker coated wooden splints with combustible paste that ignited instantly when struck across sandpaper."
+  },
+  {
+    "title": "First Permanent Camera Photograph",
+    "year": 1826,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nicéphore Niépce captured a rooftop courtyard view onto a bitumen-coated pewter plate during an eight-hour camera exposure."
+  },
+  {
+    "title": "Stephenson's Rocket Locomotive",
+    "year": 1829,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "George and Robert Stephenson's multi-tube boiler locomotive dominated the Rainhill Trials and set the blueprint for steam rail."
+  },
+  {
+    "title": "Braille Tactile Writing System",
+    "year": 1829,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Louis Braille published an embossed six-dot alphabet enabling blind readers to read and write swiftly with their fingertips."
+  },
+  {
+    "title": "Mechanical Cylinder Lawn Mower",
+    "year": 1830,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Edwin Budding adapted textile cloth-shearing blades into a wheeled machine that trimmed residential and sporting grass neatly."
+  },
+  {
+    "title": "Faraday Electromagnetic Dynamo",
+    "year": 1831,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Michael Faraday spun a copper disc between magnet poles to generate continuous electric current from mechanical motion."
+  },
+  {
+    "title": "McCormick Mechanical Grain Reaper",
+    "year": 1831,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Cyrus McCormick demonstrated a horse-drawn cutter bar machine that harvested wheat fields many times faster than hand scythes."
+  },
+  {
+    "title": "Darwin Embarks on HMS Beagle",
+    "year": 1831,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Young naturalist Charles Darwin set sail from Plymouth on a five-year surveying voyage that reshaped biological science."
+  },
+  {
+    "title": "Britain Abolishes Colonial Slavery",
+    "year": 1833,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "The Slavery Abolition Act freed hundreds of thousands of enslaved people throughout the Caribbean and British imperial territories."
+  },
+  {
+    "title": "Colt Revolving Pistol",
+    "year": 1836,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Samuel Colt patented a repeating handgun whose rotating cylinder aligned multiple chambers cleanly with a single barrel."
+  },
+  {
+    "title": "Analytical Engine Design",
+    "year": 1837,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Charles Babbage conceived a steam-driven mechanical general-purpose computer featuring conditional branching, memory, and punched-card programming."
+  },
+  {
+    "title": "Self-Scouring Steel Plow",
+    "year": 1837,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Blacksmith John Deere shaped polished saw-blade steel into a plowshare that sliced cleanly through sticky prairie sod."
+  },
+  {
+    "title": "Cooke and Wheatstone Electric Telegraph",
+    "year": 1837,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "William Cooke and Charles Wheatstone patented a multi-needle telegraph that transmitted instant railway messages along copper wires."
+  },
+  {
+    "title": "Morse Telegraph Code",
+    "year": 1838,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Samuel Morse and Alfred Vail devised a dot-and-dash electrical signaling alphabet tailored to letter frequency in English."
+  },
+  {
+    "title": "Daguerreotype Photographic Process",
+    "year": 1839,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Louis Daguerre unveiled a mercury-developed silver copperplate method that brought sharp, affordable portrait photography to the world."
+  },
+  {
+    "title": "Vulcanized Rubber",
+    "year": 1839,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Charles Goodyear discovered that heating natural latex with sulfur kept rubber elastic and durable across extreme temperatures."
+  },
+  {
+    "title": "Hydrogen Fuel Cell",
+    "year": 1839,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Welsh physicist William Robert Grove built an electrochemical gas battery generating electricity directly from hydrogen and oxygen."
+  },
+  {
+    "title": "First Opium War Begins",
+    "year": 1839,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Chinese crackdowns on illegal British opium imports provoked naval hostilities that forced imperial ports open to trade."
+  },
+  {
+    "title": "Penny Black Postage Stamp",
+    "year": 1840,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Britain introduced a prepaid adhesive stamp bearing Queen Victoria's profile, revolutionizing affordable national mail delivery."
+  },
+  {
+    "title": "Treaty of Waitangi Signed",
+    "year": 1840,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "British Crown representatives and Māori chiefs signed New Zealand's founding pact in the Bay of Islands."
+  },
+  {
+    "title": "Electric Facsimile Telegraph",
+    "year": 1843,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Scottish clockmaker Alexander Bain patented a pendulum-synchronized scanning mechanism capable of transmitting written images over telegraph lines."
+  },
+  {
+    "title": "Ada Lovelace Publishes Computer Algorithm",
+    "year": 1843,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Mathematician Ada Lovelace wrote a step-by-step sequence for calculating Bernoulli numbers and envisioned machines composing music."
+  },
+  {
+    "title": "Great Irish Famine Begins",
+    "year": 1845,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "A devastating fungal blight destroyed Ireland's staple potato harvests, triggering widespread starvation and massive overseas emigration."
+  },
+  {
+    "title": "The Saxophone",
+    "year": 1846,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Belgian instrument maker Adolphe Sax patented a conical brass woodwind fitted with a single-reed clarinet mouthpiece."
+  },
+  {
+    "title": "Surgical Ether Anesthesia",
+    "year": 1846,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "William Morton publicly inhaled ether vapor into a patient in Boston, enabling painless surgical operations for the first time."
+  },
+  {
+    "title": "Lockstitch Sewing Machine",
+    "year": 1846,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Elias Howe patented an eye-pointed needle and shuttle design that stitched durable two-thread seams faster than hand tailors."
+  },
+  {
+    "title": "Discovery of Planet Neptune",
+    "year": 1846,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Johann Galle observed an eighth solar planet precisely where mathematical anomalies in Uranus's orbit predicted it."
+  },
+  {
+    "title": "The Communist Manifesto Published",
+    "year": 1848,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Karl Marx and Friedrich Engels urged industrial workers to unite in a fiery pamphlet analyzing class struggle and capitalism."
+  },
+  {
+    "title": "California Gold Rush Begins",
+    "year": 1848,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Gold flakes found at Sutter's Mill drew hundreds of thousands of fortune seekers across oceans and overland trails."
+  },
+  {
+    "title": "Seneca Falls Women's Rights Convention",
+    "year": 1848,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Reformers gathered in New York to issue the Declaration of Sentiments, launching the organized women's suffrage movement."
+  },
+  {
+    "title": "Coiled Safety Pin",
+    "year": 1849,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Walter Hunt twisted a single spring-steel wire with a protective clasp to fasten clothing securely without pricking fingers."
+  },
+  {
+    "title": "Taiping Rebellion Begins",
+    "year": 1850,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Hong Xiuquan launched a vast millenarian uprising across southern China that devastated the Qing Empire for many years."
+  },
+  {
+    "title": "Crystal Palace Great Exhibition Opens",
+    "year": 1851,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Joseph Paxton's soaring cast-iron and plate-glass hall in Hyde Park showcased industrial marvels from nations around the world."
+  },
+  {
+    "title": "Foucault's Gyroscope",
+    "year": 1852,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Léon Foucault mounted a fast-spinning wheel in gimbals to demonstrate Earth's rotation and pioneer inertial guidance instruments."
+  },
+  {
+    "title": "Crimean War Begins",
+    "year": 1853,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Britain, France, and the Ottoman Empire clashed against Russian expansion around the Black Sea in an industrialized conflict."
+  },
+  {
+    "title": "Otis Safety Elevator",
+    "year": 1854,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Elisha Otis dramatically severed a hoisting rope in New York to prove his automatic ratchets prevented deadly elevator falls."
+  },
+  {
+    "title": "Treaty of Kanagawa Opens Japan",
+    "year": 1854,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Commodore Matthew Perry's naval expedition ended prolonged Japanese seclusion by opening two ports to American trade vessels."
+  },
+  {
+    "title": "John Snow Maps Cholera Outbreak",
+    "year": 1854,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "Physician John Snow plotted London cholera deaths around the Broad Street pump, proving the disease spread through contaminated water."
+  },
+  {
+    "title": "Laboratory Bunsen Burner",
+    "year": 1855,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Robert Bunsen and Peter Desaga created an adjustable air-mixing gas burner yielding a hot, sootless flame for chemical testing."
+  },
+  {
+    "title": "Livingstone Reaches Victoria Falls",
+    "year": 1855,
+    "type": "event",
+    "category": "Exploration",
+    "summary": "Scottish explorer David Livingstone became the first European to view the thundering Zambezi waterfall known locally as Mosi-oa-Tunya."
+  },
+  {
+    "title": "Bessemer Steelmaking Process",
+    "year": 1856,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Henry Bessemer blasted air through molten pig iron to burn away impurities and mass-produce cheap structural steel."
+  },
+  {
+    "title": "Synthetic Mauveine Dye",
+    "year": 1856,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Teenage chemist William Henry Perkin accidentally produced brilliant purple dye from coal tar, launching the synthetic chemical industry."
+  },
+  {
+    "title": "Indian Rebellion Against Company Rule",
+    "year": 1857,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Sepoy regiments and regional rulers rebelled across northern India, prompting Britain to replace Company administration with Crown rule."
+  },
+  {
+    "title": "Rechargeable Lead-Acid Battery",
+    "year": 1859,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "French physicist Gaston Planté rolled lead sheets in sulfuric acid to build the first rechargeable storage battery."
+  },
+  {
+    "title": "On the Origin of Species Published",
+    "year": 1859,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Charles Darwin presented compelling evidence that species evolve over generations through the mechanism of natural selection."
+  },
+  {
+    "title": "Lenoir Internal Combustion Engine",
+    "year": 1860,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Étienne Lenoir built a commercially viable coal-gas engine ignited by electric sparks, demonstrating practical internal combustion power."
+  },
+  {
+    "title": "Kingdom of Italy Proclaimed",
+    "year": 1861,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Victor Emmanuel II was crowned king of a newly unified Italy following campaigns led by Cavour and Garibaldi."
+  },
+  {
+    "title": "American Civil War Begins",
+    "year": 1861,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Confederate artillery fired on Fort Sumter after southern states seceded, sparking America's deadliest war over union and slavery."
+  },
+  {
+    "title": "Gatling Hand-Cranked Machine Gun",
+    "year": 1862,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Richard Jordan Gatling patented a rotating six-barrel rapid-fire weapon that cooled each barrel between shots for sustained fire."
+  },
+  {
+    "title": "Les Misérables Published",
+    "year": 1862,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Victor Hugo's sweeping French novel followed former convict Jean Valjean across poverty, justice, and Parisian street rebellion."
+  },
+  {
+    "title": "Emancipation Proclamation Issued",
+    "year": 1863,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "President Abraham Lincoln declared enslaved people in rebellious Confederate states forever free, redefining the Union's war aims."
+  },
+  {
+    "title": "London Underground Opens",
+    "year": 1863,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Steam trains carried commuters beneath London streets on the Metropolitan Railway, the world's first underground passenger metro."
+  },
+  {
+    "title": "Pasteurization Process",
+    "year": 1864,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Louis Pasteur showed that gentle heating kills spoilage microbes in wine and milk without ruining flavor or nutrition."
+  },
+  {
+    "title": "First Geneva Convention Signed",
+    "year": 1864,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Twelve European nations pledged to protect wounded soldiers and neutral Red Cross medical personnel on battlefields."
+  },
+  {
+    "title": "Mendel Presents Laws of Inheritance",
+    "year": 1865,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Gregor Mendel unveiled his pea-plant breeding findings showing how dominant and recessive traits pass discretely between generations."
+  },
+  {
+    "title": "Transatlantic Telegraph Cable Completed",
+    "year": 1866,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "The steamship Great Eastern laid a durable undersea cable connecting Ireland and Newfoundland for near-instantaneous transatlantic messaging."
+  },
+  {
+    "title": "Carbolic Antiseptic Surgery",
+    "year": 1867,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Surgeon Joseph Lister sterilized instruments, hands, and wounds with carbolic acid, drastically cutting deadly post-operative infections."
+  },
+  {
+    "title": "Dynamite Explosive",
+    "year": 1867,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Alfred Nobel absorbed volatile nitroglycerin into porous clay to create a safe, powerful blasting stick for mining and tunneling."
+  },
+  {
+    "title": "Sholes Mechanical Typewriter",
+    "year": 1868,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Christopher Latham Sholes patented a keyboard writing machine whose layout evolved into the familiar QWERTY arrangement."
+  },
+  {
+    "title": "Meiji Restoration in Japan",
+    "year": 1868,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Samurai reformers ended shogunate rule, restored imperial authority, and launched rapid industrial and constitutional modernization."
+  },
+  {
+    "title": "Westinghouse Railway Air Brake",
+    "year": 1869,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "George Westinghouse used compressed air pipes running along entire trains so locomotives could brake all cars simultaneously."
+  },
+  {
+    "title": "Synthetic Margarine Spread",
+    "year": 1869,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "French chemist Hippolyte Mège-Mouriès churned beef tallow with milk to patent an affordable butter substitute for workers and soldiers."
+  },
+  {
+    "title": "Mendeleev Publishes Periodic Table",
+    "year": 1869,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Dmitri Mendeleev arranged chemical elements by atomic weight and boldly left gaps predicting undiscovered elements' exact properties."
+  },
+  {
+    "title": "Suez Canal Opens",
+    "year": 1869,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "An artificial sea-level waterway across Egypt connected the Mediterranean and Red Seas, slashing maritime voyages between Europe and Asia."
+  },
+  {
+    "title": "First Transcontinental Railroad Completed",
+    "year": 1869,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Crews drove a ceremonial golden spike at Promontory Summit in Utah, uniting eastern and Pacific rail networks."
+  },
+  {
+    "title": "Celluloid Moldable Plastic",
+    "year": 1870,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Wesley Hyatt combined nitrocellulose and camphor to produce the first widely manufactured thermoplastic material."
+  },
+  {
+    "title": "Franco-Prussian War Begins",
+    "year": 1870,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Prussia and allied German states swiftly defeated Imperial France, toppling Napoleon III and redrawing European power."
+  },
+  {
+    "title": "Unification of Germany Proclaimed",
+    "year": 1871,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "German princes proclaimed Wilhelm I emperor in Versailles's Hall of Mirrors under Otto von Bismarck's diplomatic orchestration."
+  },
+  {
+    "title": "Maxwell Publishes Electromagnetism Treatise",
+    "year": 1873,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "James Clerk Maxwell united electricity, magnetism, and light into a single mathematical framework of electromagnetic waves."
+  },
+  {
+    "title": "Two-Strand Barbed Wire",
+    "year": 1874,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Joseph Glidden patented twisted wire fencing studded with sharp locking barbs that transformed open-range cattle ranching."
+  },
+  {
+    "title": "First Impressionist Art Exhibition",
+    "year": 1874,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Monet, Renoir, Degas, and Pissarro defied Paris Salon juries to exhibit luminous, spontaneous paintings of modern life."
+  },
+  {
+    "title": "The Telephone",
+    "year": 1876,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Alexander Graham Bell patented an acoustic-electric transducer that transmitted recognizable human speech over wire."
+  },
+  {
+    "title": "Four-Stroke Otto Engine",
+    "year": 1876,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nikolaus Otto perfected a quiet, efficient four-stroke internal combustion cycle that powered automobiles for generations."
+  },
+  {
+    "title": "Tin-Foil Phonograph",
+    "year": 1877,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Thomas Edison etched sound vibrations onto a rotating metal cylinder and played back a human voice for the first time."
+  },
+  {
+    "title": "Swan Lake Ballet Premieres",
+    "year": 1877,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Pyotr Ilyich Tchaikovsky's enchanting ballet score debuted at Moscow's Bolshoi Theatre, later becoming a cornerstone of classical dance."
+  },
+  {
+    "title": "Incandescent Carbon Light Bulb",
+    "year": 1879,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Thomas Edison demonstrated a long-burning vacuum glass lamp with a glowing carbonized filament suited for home electrical grids."
+  },
+  {
+    "title": "Mechanical Cash Register",
+    "year": 1879,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Saloon owner James Ritty patented a ringing mechanical counter that recorded retail sales totals and deterred employee theft."
+  },
+  {
+    "title": "Public Electric Tramway",
+    "year": 1881,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Werner von Siemens opened the world's first electric streetcar service near Berlin, drawing power directly through iron rails."
+  },
+  {
+    "title": "Tuberculosis Bacterium Identified",
+    "year": 1882,
+    "type": "event",
+    "category": "Medicine",
+    "summary": "German microbiologist Robert Koch isolated the rod-shaped bacillus responsible for tuberculosis, establishing strict standards for proving infectious disease."
+  },
+  {
+    "title": "Sagrada Família Construction Begins",
+    "year": 1882,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Builders laid the foundations of Barcelona's soaring basilica, soon reimagined by Antoni Gaudí with organic, nature-inspired spires."
+  },
+  {
+    "title": "Brooklyn Bridge Opens",
+    "year": 1883,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "John and Washington Roebling's pioneering steel-wire suspension span linked Manhattan and Brooklyn above the busy East River."
+  },
+  {
+    "title": "Thus Spoke Zarathustra Begins Publication",
+    "year": 1883,
+    "type": "event",
+    "category": "Philosophy & Religion",
+    "summary": "Friedrich Nietzsche wrote a poetic philosophical work introducing concepts of eternal recurrence and self-overcoming."
+  },
+  {
+    "title": "Maxim Automatic Machine Gun",
+    "year": 1884,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Hiram Maxim harnessed recoil energy to load, fire, and eject cartridges continuously with a single trigger pull."
+  },
+  {
+    "title": "Parsons Steam Turbine",
+    "year": 1884,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Charles Parsons directed high-pressure steam through spinning bladed wheels, creating compact turbines for power plants and fast ships."
+  },
+  {
+    "title": "Capillary Fountain Pen",
+    "year": 1884,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Lewis Waterman patented a three-channel ink feed that prevented messy blots and made portable nib pens reliable."
+  },
+  {
+    "title": "Berlin Conference Partitions Africa",
+    "year": 1884,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "European powers met in Germany to set rules for claiming African territories without consulting any African leaders."
+  },
+  {
+    "title": "Chain-Driven Safety Bicycle",
+    "year": 1885,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "John Kemp Starley built the Rover bicycle with two equal-sized wheels and chain gearing, replacing hazardous high-wheelers."
+  },
+  {
+    "title": "Rabies Vaccine Developed",
+    "year": 1885,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Louis Pasteur and Émile Roux saved a mauled boy using weakened viral tissue, conquering a previously fatal infection."
+  },
+  {
+    "title": "Benz Patent-Motorwagen Automobile",
+    "year": 1886,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Karl Benz patented a lightweight three-wheeled carriage driven by a rear-mounted gasoline engine, inaugurating the automobile era."
+  },
+  {
+    "title": "Hall-Héroult Aluminum Smelting Process",
+    "year": 1886,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Charles Hall and Paul Héroult independently refined aluminum using molten electrolysis, turning a precious metal into everyday material."
+  },
+  {
+    "title": "Mechanical Dishwashing Machine",
+    "year": 1886,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Josephine Cochrane patented a copper boiler rack system that sprayed hot soapy water over fragile china without chipping."
+  },
+  {
+    "title": "Coca-Cola Syrup Formula",
+    "year": 1886,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Atlanta pharmacist John Stith Pemberton blended flavored botanical extracts into a carbonated fountain drink sold as a refreshing tonic."
+  },
+  {
+    "title": "Statue of Liberty Dedicated",
+    "year": 1886,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "France's colossal copper sculpture by Frédéric Auguste Bartholdi rose over New York Harbor as an enduring beacon of liberty."
+  },
+  {
+    "title": "Flat-Disc Gramophone",
+    "year": 1887,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Emile Berliner replaced fragile wax cylinders with lateral-cut shellac discs that could be stamped rapidly for mass music distribution."
+  },
+  {
+    "title": "Michelson-Morley Luminiferous Aether Experiment",
+    "year": 1887,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Precision light-interference measurements found no trace of luminiferous aether wind, clearing the path toward modern relativity."
+  },
+  {
+    "title": "Pneumatic Rubber Tire",
+    "year": 1888,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Veterinarian John Boyd Dunlop inflated canvas-wrapped rubber tubing around bicycle wheels, smoothing bumpy rides and boosting speed."
+  },
+  {
+    "title": "Kodak Roll-Film Camera",
+    "year": 1888,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "George Eastman put flexible film inside a handheld wooden box, making snapshot photography accessible to ordinary families."
+  },
+  {
+    "title": "Alternating Current Induction Motor",
+    "year": 1888,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nikola Tesla patented a brushless polyphase motor driven by rotating magnetic fields that powered modern electric factories."
+  },
+  {
+    "title": "First Ballpoint Pen",
+    "year": 1888,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Leather tanner John Loud patented a tiny rotating metal ball socket to dispense ink smoothly onto rough surfaces."
+  },
+  {
+    "title": "Hollerith Punch-Card Tabulating Machine",
+    "year": 1889,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Herman Hollerith built electromechanical card readers that tallied national census statistics in months rather than years."
+  },
+  {
+    "title": "Eiffel Tower Opens in Paris",
+    "year": 1889,
+    "type": "event",
+    "category": "Architecture",
+    "summary": "Gustave Eiffel's wrought-iron lattice tower soared above the World's Fair as the tallest human-built structure of its day."
+  },
+  {
+    "title": "Van Gogh Paints The Starry Night",
+    "year": 1889,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Vincent van Gogh captured swirling cypress trees and radiant nocturnal skies from his asylum window in Saint-Rémy-de-Provence."
+  },
+  {
+    "title": "Kinetoscope Motion Picture Viewer",
+    "year": 1891,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Thomas Edison and William Dickson unveiled a peephole cabinet that ran perforated film strips past a shutter to show movement."
+  },
+  {
+    "title": "High-Voltage Tesla Coil",
+    "year": 1891,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nikola Tesla invented an air-core resonant transformer capable of producing towering electrical arcs and high-frequency wireless currents."
+  },
+  {
+    "title": "Inclined Moving Escalator",
+    "year": 1892,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Jesse Reno patented an endless conveyor belt with cleats that carried pedestrians smoothly upward between building floors."
+  },
+  {
+    "title": "Dewar Vacuum Thermos Flask",
+    "year": 1892,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Scottish chemist James Dewar sealed double-walled silvered glass with an evacuated gap to keep liquefied gases icy cold."
+  },
+  {
+    "title": "Clasp Locker Zipper Precursor",
+    "year": 1893,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Whitcomb Judson patented an interlocking hook-and-eye shoe fastener operated by a sliding pull tab."
+  },
+  {
+    "title": "Compression-Ignition Diesel Engine",
+    "year": 1893,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Rudolf Diesel patented an engine that ignited heavy fuel solely through high air compression without needing spark plugs."
+  },
+  {
+    "title": "Original Chicago Ferris Wheel",
+    "year": 1893,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "George Ferris engineered a monumental steel observation wheel carrying thirty-six wooden passenger cars above the Columbian Exposition."
+  },
+  {
+    "title": "New Zealand Grants Women Suffrage",
+    "year": 1893,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Led by Kate Sheppard's petitions, New Zealand became the first self-governing country granting all women parliamentary voting rights."
+  },
+  {
+    "title": "Lumière Cinématographe Projector",
+    "year": 1895,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Auguste and Louis Lumière invented a portable camera-projector that cast moving films onto screens for paying theater audiences."
+  },
+  {
+    "title": "Medical X-Ray Imaging",
+    "year": 1895,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Wilhelm Röntgen discovered invisible penetrating radiation that photographed bones inside living human hands without surgery."
+  },
+  {
+    "title": "Wireless Radio Telegraphy",
+    "year": 1896,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Guglielmo Marconi patented a spark-gap transmitter and coherer receiver capable of sending Morse signals without wires."
+  },
+  {
+    "title": "First Modern Olympic Games",
+    "year": 1896,
+    "type": "event",
+    "category": "Culture & Arts",
+    "summary": "Athletes from fourteen nations competed in Athens's marble Panathenaic Stadium as Pierre de Coubertin revived the ancient games."
+  },
+  {
+    "title": "Pure Aspirin Synthesis",
+    "year": 1897,
+    "type": "invention",
+    "category": "Medicine",
+    "summary": "Chemist Felix Hoffmann formulated stable acetylsalicylic acid, creating a gentle, effective pain reliever and fever reducer."
+  },
+  {
+    "title": "Discovery of the Electron",
+    "year": 1897,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Physicist Joseph John Thomson showed that cathode rays consist of negatively charged subatomic particles lighter than hydrogen atoms."
+  },
+  {
+    "title": "Magnetic Wire Sound Recorder",
+    "year": 1898,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Danish engineer Valdemar Poulsen magnetized steel piano wire passing an electromagnet, founding magnetic audio recording."
+  },
+  {
+    "title": "Radio-Controlled Model Boat",
+    "year": 1898,
+    "type": "invention",
+    "category": "Invention",
+    "summary": "Nikola Tesla steered an unmanned vessel inside Madison Square Garden using wireless radio signals, inaugurating remote robotics."
+  },
+  {
+    "title": "Spanish-American War",
+    "year": 1898,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "Following the USS Maine explosion, the United States defeated Spain and acquired Puerto Rico, Guam, and the Philippines."
+  },
+  {
+    "title": "Discovery of Radium and Polonium",
+    "year": 1898,
+    "type": "event",
+    "category": "Science & Math",
+    "summary": "Marie and Pierre Curie painstakingly refined tons of pitchblende ore to isolate two intensely radioactive new elements."
+  },
+  {
+    "title": "First Hague Peace Conference",
+    "year": 1899,
+    "type": "event",
+    "category": "Empire & Politics",
+    "summary": "Delegates from twenty-six nations met in the Netherlands to codify laws of war and create an international arbitration court."
+  },
+  {
+    "title": "Second Boer War Begins",
+    "year": 1899,
+    "type": "event",
+    "category": "War & Conflict",
+    "summary": "British imperial troops clashed with Dutch-descended Boer republics across southern Africa in a bitter conflict over sovereignty and gold."
+  }
+]
